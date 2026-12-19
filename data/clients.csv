@@ -1,0 +1,601 @@
+client_id,client_type,first_name,last_name,date_of_birth,gender,country,region,acquisition_purpose,satisfaction_score,loan_applied,referral_channel
+DEMO0001,Individual,Demo1,Buyer,1971-12-20,M,Canada,British Columbia,Investment,5,No,Website
+DEMO0002,Company,Demo2,Buyer,1996-12-19,F,Canada,British Columbia,Home,3,No,Agency
+DEMO0003,Individual,Demo3,Buyer,1979-12-20,Other,Germany,Berlin,Home,4,No,Website
+DEMO0004,Individual,Demo4,Buyer,1980-12-19,M,Australia,New South Wales,Home,3,No,Agency
+DEMO0005,Individual,Demo5,Buyer,1984-12-19,M,USA,California,Home,3,No,Client
+DEMO0006,Individual,Demo6,Buyer,1964-12-19,F,Germany,Bavaria,Home,5,No,Agency
+DEMO0007,Individual,Demo7,Buyer,1980-12-19,M,Germany,Berlin,Investment,2,No,Website
+DEMO0008,Individual,Demo8,Buyer,1994-12-19,F,France,Provence,Investment,3,Yes,Website
+DEMO0009,Individual,Demo9,Buyer,1982-12-19,F,USA,Florida,Investment,4,Yes,Agency
+DEMO0010,Individual,Demo10,Buyer,1992-12-19,F,Australia,Victoria,Investment,4,No,Website
+DEMO0011,Individual,Demo11,Buyer,1986-12-19,F,USA,Texas,Home,2,No,Client
+DEMO0012,Individual,Demo12,Buyer,1968-12-19,M,France,Provence,Investment,4,No,Agency
+DEMO0013,Individual,Demo13,Buyer,1972-12-19,F,Germany,Bavaria,Investment,4,Yes,Client
+DEMO0014,Individual,Demo14,Buyer,1962-12-19,Other,UK,England,Investment,4,No,Agency
+DEMO0015,Individual,Demo15,Buyer,1992-12-19,M,Germany,Berlin,Home,5,Yes,Client
+DEMO0016,Individual,Demo16,Buyer,1980-12-19,F,USA,Colorado,Investment,3,Yes,Website
+DEMO0017,Individual,Demo17,Buyer,1963-12-20,F,Canada,Ontario,Home,4,Yes,Agency
+DEMO0018,Individual,Demo18,Buyer,1990-12-19,M,USA,Colorado,Home,3,Yes,Website
+DEMO0019,Individual,Demo19,Buyer,1978-12-19,F,Canada,Ontario,Home,4,No,Website
+DEMO0020,Individual,Demo20,Buyer,1984-12-19,F,USA,Colorado,Home,3,No,Website
+DEMO0021,Individual,Demo21,Buyer,1969-12-19,F,Germany,Bavaria,Home,2,No,Website
+DEMO0022,Individual,Demo22,Buyer,1979-12-20,F,USA,Nevada,Home,4,No,Client
+DEMO0023,Individual,Demo23,Buyer,1968-12-19,F,Germany,Bavaria,Investment,3,No,Agency
+DEMO0024,Individual,Demo24,Buyer,1973-12-19,F,Australia,New South Wales,Home,4,No,Website
+DEMO0025,Individual,Demo25,Buyer,1971-12-20,M,UK,Scotland,Investment,2,Yes,Agency
+DEMO0026,Individual,Demo26,Buyer,1986-12-19,M,Canada,British Columbia,Home,3,Yes,Website
+DEMO0027,Individual,Demo27,Buyer,1975-12-20,F,Canada,Ontario,Home,5,No,Client
+DEMO0028,Individual,Demo28,Buyer,1998-12-19,F,France,Ile-de-France,Home,4,Yes,Agency
+DEMO0029,Individual,Demo29,Buyer,1980-12-19,M,Germany,Bavaria,Home,2,No,Agency
+DEMO0030,Company,Demo30,Buyer,1962-12-19,F,UK,Scotland,Investment,4,No,Agency
+DEMO0031,Individual,Demo31,Buyer,1972-12-19,F,USA,California,Investment,5,Yes,Agency
+DEMO0032,Individual,Demo32,Buyer,1969-12-19,F,USA,Texas,Home,5,No,Website
+DEMO0033,Individual,Demo33,Buyer,1988-12-19,M,Canada,British Columbia,Home,5,No,Agency
+DEMO0034,Individual,Demo34,Buyer,1995-12-20,M,USA,Nevada,Investment,5,Yes,Website
+DEMO0035,Individual,Demo35,Buyer,1957-12-19,M,Australia,Victoria,Investment,3,No,Agency
+DEMO0036,Individual,Demo36,Buyer,1992-12-19,F,USA,California,Home,4,Yes,Website
+DEMO0037,Individual,Demo37,Buyer,2004-12-19,M,USA,Texas,Investment,4,Yes,Client
+DEMO0038,Individual,Demo38,Buyer,1988-12-19,F,UK,England,Investment,2,No,Website
+DEMO0039,Individual,Demo39,Buyer,2004-12-19,M,Australia,New South Wales,Home,4,Yes,Client
+DEMO0040,Individual,Demo40,Buyer,1986-12-19,F,Australia,New South Wales,Investment,5,Yes,Agency
+DEMO0041,Individual,Demo41,Buyer,1996-12-19,F,USA,Colorado,Home,5,Yes,Client
+DEMO0042,Individual,Demo42,Buyer,1962-12-19,M,Canada,British Columbia,Home,5,No,Website
+DEMO0043,Individual,Demo43,Buyer,1977-12-19,F,Australia,New South Wales,Home,2,Yes,Website
+DEMO0044,Individual,Demo44,Buyer,1980-12-19,M,USA,California,Investment,2,No,Website
+DEMO0045,Individual,Demo45,Buyer,1972-12-19,M,USA,Texas,Investment,3,No,Agency
+DEMO0046,Individual,Demo46,Buyer,1965-12-19,M,Canada,British Columbia,Home,4,No,Website
+DEMO0047,Individual,Demo47,Buyer,1989-12-19,F,UK,Scotland,Home,2,Yes,Agency
+DEMO0048,Individual,Demo48,Buyer,1992-12-19,M,USA,Colorado,Home,3,No,Website
+DEMO0049,Individual,Demo49,Buyer,1986-12-19,M,USA,Colorado,Home,5,No,Agency
+DEMO0050,Individual,Demo50,Buyer,1987-12-20,Other,Germany,Berlin,Home,2,No,Website
+DEMO0051,Individual,Demo51,Buyer,1988-12-19,M,USA,Texas,Home,3,No,Website
+DEMO0052,Individual,Demo52,Buyer,1992-12-19,F,Canada,British Columbia,Home,3,Yes,Website
+DEMO0053,Individual,Demo53,Buyer,1968-12-19,Other,Germany,Berlin,Investment,5,No,Agency
+DEMO0054,Individual,Demo54,Buyer,1960-12-19,M,Germany,Bavaria,Investment,3,No,Agency
+DEMO0055,Individual,Demo55,Buyer,1966-12-19,F,Canada,British Columbia,Investment,5,No,Website
+DEMO0056,Individual,Demo56,Buyer,1978-12-19,F,USA,Texas,Investment,4,Yes,Agency
+DEMO0057,Individual,Demo57,Buyer,1985-12-19,F,France,Provence,Home,2,Yes,Agency
+DEMO0058,Individual,Demo58,Buyer,1968-12-19,F,Australia,Victoria,Investment,2,No,Agency
+DEMO0059,Individual,Demo59,Buyer,1987-12-20,M,USA,Nevada,Home,5,Yes,Agency
+DEMO0060,Individual,Demo60,Buyer,1982-12-19,M,USA,California,Home,5,Yes,Website
+DEMO0061,Individual,Demo61,Buyer,1969-12-19,M,USA,Florida,Investment,5,No,Agency
+DEMO0062,Individual,Demo62,Buyer,1960-12-19,M,Canada,British Columbia,Investment,3,Yes,Website
+DEMO0063,Individual,Demo63,Buyer,1963-12-20,M,USA,Nevada,Home,5,Yes,Agency
+DEMO0064,Individual,Demo64,Buyer,1986-12-19,F,USA,Nevada,Investment,5,No,Website
+DEMO0065,Individual,Demo65,Buyer,1960-12-19,F,Germany,Berlin,Home,5,Yes,Client
+DEMO0066,Individual,Demo66,Buyer,1990-12-19,M,Germany,Bavaria,Home,2,No,Agency
+DEMO0067,Company,Demo67,Buyer,1962-12-19,F,Germany,Bavaria,Home,5,No,Website
+DEMO0068,Individual,Demo68,Buyer,1984-12-19,M,USA,Texas,Home,2,No,Website
+DEMO0069,Individual,Demo69,Buyer,1991-12-20,M,USA,Texas,Home,4,No,Website
+DEMO0070,Individual,Demo70,Buyer,1997-12-19,M,USA,Texas,Home,4,Yes,Website
+DEMO0071,Individual,Demo71,Buyer,1989-12-19,M,UK,Scotland,Home,5,No,Agency
+DEMO0072,Individual,Demo72,Buyer,1977-12-19,M,USA,Florida,Home,3,No,Website
+DEMO0073,Individual,Demo73,Buyer,1970-12-19,F,UK,England,Investment,3,Yes,Website
+DEMO0074,Individual,Demo74,Buyer,1980-12-19,F,Germany,Bavaria,Home,3,No,Client
+DEMO0075,Individual,Demo75,Buyer,2001-12-19,M,Australia,Victoria,Home,5,No,Agency
+DEMO0076,Individual,Demo76,Buyer,1972-12-19,M,UK,England,Home,5,Yes,Website
+DEMO0077,Individual,Demo77,Buyer,2003-12-20,M,USA,Texas,Home,5,Yes,Website
+DEMO0078,Individual,Demo78,Buyer,1968-12-19,M,Canada,British Columbia,Home,4,Yes,Website
+DEMO0079,Individual,Demo79,Buyer,1964-12-19,M,France,Ile-de-France,Investment,3,Yes,Website
+DEMO0080,Individual,Demo80,Buyer,1985-12-19,F,Germany,Bavaria,Home,2,No,Client
+DEMO0081,Individual,Demo81,Buyer,1983-12-20,F,UK,England,Investment,3,Yes,Client
+DEMO0082,Individual,Demo82,Buyer,2001-12-19,M,France,Provence,Home,2,No,Agency
+DEMO0083,Individual,Demo83,Buyer,1959-12-20,M,France,Provence,Home,4,No,Agency
+DEMO0084,Company,Demo84,Buyer,1999-12-20,F,Germany,Berlin,Home,2,Yes,Website
+DEMO0085,Individual,Demo85,Buyer,1983-12-20,M,UK,England,Home,2,Yes,Website
+DEMO0086,Individual,Demo86,Buyer,1988-12-19,F,USA,Florida,Investment,3,No,Website
+DEMO0087,Individual,Demo87,Buyer,1971-12-20,F,Canada,Ontario,Investment,3,No,Website
+DEMO0088,Individual,Demo88,Buyer,1974-12-19,F,USA,Florida,Home,4,No,Agency
+DEMO0089,Individual,Demo89,Buyer,1983-12-20,M,France,Ile-de-France,Home,4,No,Agency
+DEMO0090,Individual,Demo90,Buyer,1958-12-19,M,USA,Nevada,Investment,2,Yes,Website
+DEMO0091,Individual,Demo91,Buyer,1986-12-19,M,USA,Florida,Home,2,No,Website
+DEMO0092,Company,Demo92,Buyer,1996-12-19,M,USA,Florida,Investment,5,No,Website
+DEMO0093,Individual,Demo93,Buyer,2004-12-19,Other,UK,Scotland,Investment,5,Yes,Agency
+DEMO0094,Individual,Demo94,Buyer,1992-12-19,F,USA,Colorado,Home,3,No,Website
+DEMO0095,Individual,Demo95,Buyer,1985-12-19,M,France,Ile-de-France,Home,2,No,Website
+DEMO0096,Individual,Demo96,Buyer,1965-12-19,F,Germany,Bavaria,Investment,2,Yes,Website
+DEMO0097,Individual,Demo97,Buyer,1986-12-19,M,USA,Florida,Investment,5,No,Client
+DEMO0098,Company,Demo98,Buyer,1985-12-19,M,UK,England,Home,3,Yes,Website
+DEMO0099,Individual,Demo99,Buyer,1989-12-19,F,Canada,British Columbia,Home,3,No,Website
+DEMO0100,Individual,Demo100,Buyer,1969-12-19,F,France,Provence,Investment,3,No,Website
+DEMO0101,Individual,Demo101,Buyer,1969-12-19,M,Australia,New South Wales,Home,3,No,Agency
+DEMO0102,Individual,Demo102,Buyer,1970-12-19,M,France,Ile-de-France,Investment,5,Yes,Agency
+DEMO0103,Individual,Demo103,Buyer,1977-12-19,F,France,Ile-de-France,Home,5,Yes,Website
+DEMO0104,Individual,Demo104,Buyer,1963-12-20,F,USA,Nevada,Home,3,No,Website
+DEMO0105,Company,Demo105,Buyer,1968-12-19,F,USA,Texas,Investment,5,No,Website
+DEMO0106,Individual,Demo106,Buyer,1980-12-19,M,USA,Colorado,Investment,2,No,Website
+DEMO0107,Individual,Demo107,Buyer,2003-12-20,F,Germany,Berlin,Investment,4,Yes,Website
+DEMO0108,Individual,Demo108,Buyer,1990-12-19,M,Australia,Victoria,Home,3,Yes,Agency
+DEMO0109,Individual,Demo109,Buyer,1983-12-20,F,USA,Colorado,Home,2,No,Website
+DEMO0110,Individual,Demo110,Buyer,1969-12-19,F,Canada,Ontario,Investment,4,No,Website
+DEMO0111,Individual,Demo111,Buyer,1976-12-19,M,Canada,Ontario,Home,2,No,Website
+DEMO0112,Individual,Demo112,Buyer,1989-12-19,M,USA,Colorado,Investment,5,Yes,Agency
+DEMO0113,Individual,Demo113,Buyer,1980-12-19,M,USA,Florida,Investment,4,Yes,Agency
+DEMO0114,Individual,Demo114,Buyer,1989-12-19,M,Germany,Bavaria,Investment,3,Yes,Agency
+DEMO0115,Individual,Demo115,Buyer,1970-12-19,F,France,Provence,Investment,3,Yes,Agency
+DEMO0116,Individual,Demo116,Buyer,1959-12-20,F,France,Provence,Home,5,No,Website
+DEMO0117,Individual,Demo117,Buyer,1981-12-19,M,UK,England,Investment,2,Yes,Agency
+DEMO0118,Individual,Demo118,Buyer,1980-12-19,F,France,Ile-de-France,Home,3,No,Website
+DEMO0119,Individual,Demo119,Buyer,1971-12-20,F,USA,Colorado,Home,5,Yes,Website
+DEMO0120,Individual,Demo120,Buyer,1982-12-19,Other,USA,Florida,Investment,5,No,Agency
+DEMO0121,Individual,Demo121,Buyer,1979-12-20,F,France,Provence,Investment,5,Yes,Website
+DEMO0122,Individual,Demo122,Buyer,1965-12-19,M,UK,England,Investment,4,Yes,Agency
+DEMO0123,Individual,Demo123,Buyer,1991-12-20,M,Australia,Victoria,Home,5,Yes,Client
+DEMO0124,Individual,Demo124,Buyer,1984-12-19,M,USA,Colorado,Home,4,Yes,Website
+DEMO0125,Individual,Demo125,Buyer,1995-12-20,M,Germany,Bavaria,Home,4,No,Website
+DEMO0126,Individual,Demo126,Buyer,1984-12-19,F,Germany,Berlin,Investment,5,No,Website
+DEMO0127,Individual,Demo127,Buyer,1985-12-19,F,USA,Nevada,Home,5,No,Agency
+DEMO0128,Individual,Demo128,Buyer,1978-12-19,F,Australia,Victoria,Home,2,No,Agency
+DEMO0129,Individual,Demo129,Buyer,1997-12-19,M,USA,Texas,Home,2,Yes,Agency
+DEMO0130,Individual,Demo130,Buyer,1971-12-20,M,Australia,New South Wales,Investment,3,Yes,Website
+DEMO0131,Individual,Demo131,Buyer,1991-12-20,M,USA,California,Home,2,Yes,Agency
+DEMO0132,Individual,Demo132,Buyer,1966-12-19,F,UK,Scotland,Home,3,No,Agency
+DEMO0133,Individual,Demo133,Buyer,1969-12-19,M,UK,England,Investment,2,No,Client
+DEMO0134,Individual,Demo134,Buyer,1985-12-19,M,Germany,Bavaria,Investment,2,Yes,Website
+DEMO0135,Individual,Demo135,Buyer,1992-12-19,M,France,Ile-de-France,Investment,5,No,Agency
+DEMO0136,Individual,Demo136,Buyer,1983-12-20,M,Canada,British Columbia,Home,3,Yes,Website
+DEMO0137,Individual,Demo137,Buyer,1955-12-20,F,France,Provence,Investment,5,No,Agency
+DEMO0138,Individual,Demo138,Buyer,1973-12-19,F,Australia,New South Wales,Investment,4,No,Client
+DEMO0139,Individual,Demo139,Buyer,1974-12-19,Other,USA,Florida,Investment,3,No,Client
+DEMO0140,Individual,Demo140,Buyer,2003-12-20,F,USA,Texas,Home,5,No,Website
+DEMO0141,Individual,Demo141,Buyer,1962-12-19,F,Germany,Bavaria,Home,4,No,Website
+DEMO0142,Individual,Demo142,Buyer,1990-12-19,F,Australia,Victoria,Investment,2,No,Agency
+DEMO0143,Individual,Demo143,Buyer,1979-12-20,M,France,Provence,Home,3,No,Agency
+DEMO0144,Individual,Demo144,Buyer,1979-12-20,M,Canada,Ontario,Investment,3,Yes,Website
+DEMO0145,Individual,Demo145,Buyer,1985-12-19,F,Canada,Ontario,Investment,2,No,Website
+DEMO0146,Individual,Demo146,Buyer,1994-12-19,M,USA,California,Investment,2,Yes,Agency
+DEMO0147,Individual,Demo147,Buyer,1989-12-19,F,Germany,Bavaria,Home,4,Yes,Website
+DEMO0148,Individual,Demo148,Buyer,1983-12-20,M,Canada,Ontario,Investment,2,Yes,Website
+DEMO0149,Individual,Demo149,Buyer,1994-12-19,M,Canada,British Columbia,Home,5,Yes,Client
+DEMO0150,Individual,Demo150,Buyer,1979-12-20,M,USA,Colorado,Home,4,No,Website
+DEMO0151,Individual,Demo151,Buyer,1971-12-20,F,Germany,Berlin,Home,5,No,Website
+DEMO0152,Individual,Demo152,Buyer,1969-12-19,M,UK,Scotland,Investment,5,No,Client
+DEMO0153,Individual,Demo153,Buyer,1999-12-20,M,USA,Colorado,Home,4,Yes,Client
+DEMO0154,Individual,Demo154,Buyer,1963-12-20,F,Canada,British Columbia,Investment,3,Yes,Website
+DEMO0155,Individual,Demo155,Buyer,2004-12-19,M,USA,Texas,Home,5,Yes,Website
+DEMO0156,Individual,Demo156,Buyer,1978-12-19,M,Germany,Bavaria,Investment,3,No,Agency
+DEMO0157,Individual,Demo157,Buyer,2004-12-19,F,Canada,Ontario,Home,5,Yes,Agency
+DEMO0158,Individual,Demo158,Buyer,1970-12-19,F,Australia,New South Wales,Investment,5,No,Agency
+DEMO0159,Individual,Demo159,Buyer,1966-12-19,M,France,Ile-de-France,Investment,3,No,Website
+DEMO0160,Individual,Demo160,Buyer,1969-12-19,M,UK,Scotland,Investment,4,No,Website
+DEMO0161,Individual,Demo161,Buyer,1981-12-19,M,USA,Florida,Investment,2,Yes,Agency
+DEMO0162,Individual,Demo162,Buyer,1971-12-20,F,USA,Colorado,Investment,3,No,Agency
+DEMO0163,Individual,Demo163,Buyer,1985-12-19,F,USA,California,Home,5,Yes,Agency
+DEMO0164,Individual,Demo164,Buyer,1990-12-19,F,France,Ile-de-France,Investment,2,Yes,Agency
+DEMO0165,Individual,Demo165,Buyer,1985-12-19,F,Germany,Bavaria,Investment,4,No,Website
+DEMO0166,Individual,Demo166,Buyer,1993-12-19,M,USA,California,Home,3,Yes,Agency
+DEMO0167,Individual,Demo167,Buyer,1957-12-19,F,France,Ile-de-France,Investment,5,No,Website
+DEMO0168,Individual,Demo168,Buyer,1969-12-19,M,Canada,Ontario,Investment,4,No,Website
+DEMO0169,Individual,Demo169,Buyer,1988-12-19,Other,France,Provence,Home,5,No,Agency
+DEMO0170,Individual,Demo170,Buyer,1956-12-19,F,USA,California,Investment,5,No,Agency
+DEMO0171,Individual,Demo171,Buyer,2004-12-19,M,USA,Nevada,Home,4,Yes,Agency
+DEMO0172,Individual,Demo172,Buyer,1992-12-19,F,UK,Scotland,Investment,2,No,Client
+DEMO0173,Individual,Demo173,Buyer,1995-12-20,M,USA,California,Home,5,No,Client
+DEMO0174,Individual,Demo174,Buyer,1972-12-19,M,USA,Florida,Home,3,Yes,Website
+DEMO0175,Individual,Demo175,Buyer,1987-12-20,M,USA,California,Investment,5,Yes,Website
+DEMO0176,Individual,Demo176,Buyer,1991-12-20,F,France,Provence,Home,3,No,Website
+DEMO0177,Individual,Demo177,Buyer,1991-12-20,F,USA,Nevada,Home,3,Yes,Agency
+DEMO0178,Individual,Demo178,Buyer,1953-12-19,F,USA,Florida,Investment,3,No,Agency
+DEMO0179,Individual,Demo179,Buyer,1964-12-19,M,Canada,Ontario,Home,3,No,Client
+DEMO0180,Individual,Demo180,Buyer,1974-12-19,M,USA,Colorado,Investment,4,No,Client
+DEMO0181,Company,Demo181,Buyer,1962-12-19,F,USA,Texas,Home,4,No,Website
+DEMO0182,Individual,Demo182,Buyer,1976-12-19,F,France,Provence,Investment,3,No,Client
+DEMO0183,Individual,Demo183,Buyer,1981-12-19,Other,UK,Scotland,Investment,4,No,Website
+DEMO0184,Individual,Demo184,Buyer,2002-12-19,M,USA,Nevada,Home,5,No,Client
+DEMO0185,Individual,Demo185,Buyer,1978-12-19,F,USA,Nevada,Investment,3,Yes,Agency
+DEMO0186,Individual,Demo186,Buyer,1968-12-19,M,UK,Scotland,Investment,3,No,Agency
+DEMO0187,Individual,Demo187,Buyer,1999-12-20,F,USA,California,Home,5,Yes,Agency
+DEMO0188,Individual,Demo188,Buyer,1993-12-19,Other,USA,Texas,Home,5,No,Website
+DEMO0189,Individual,Demo189,Buyer,1978-12-19,M,USA,California,Home,4,No,Website
+DEMO0190,Individual,Demo190,Buyer,2004-12-19,F,USA,Colorado,Home,2,Yes,Website
+DEMO0191,Individual,Demo191,Buyer,1973-12-19,M,UK,Scotland,Home,4,Yes,Client
+DEMO0192,Individual,Demo192,Buyer,1993-12-19,M,France,Ile-de-France,Home,4,No,Client
+DEMO0193,Individual,Demo193,Buyer,1981-12-19,Other,USA,California,Home,5,No,Agency
+DEMO0194,Individual,Demo194,Buyer,1959-12-20,M,USA,Texas,Investment,4,No,Website
+DEMO0195,Individual,Demo195,Buyer,1984-12-19,F,USA,Colorado,Home,3,Yes,Client
+DEMO0196,Individual,Demo196,Buyer,1982-12-19,F,USA,Colorado,Home,5,Yes,Agency
+DEMO0197,Individual,Demo197,Buyer,1980-12-19,M,USA,Nevada,Investment,3,No,Agency
+DEMO0198,Individual,Demo198,Buyer,1968-12-19,M,Australia,Victoria,Investment,5,Yes,Website
+DEMO0199,Individual,Demo199,Buyer,1985-12-19,M,France,Provence,Home,2,Yes,Website
+DEMO0200,Individual,Demo200,Buyer,1982-12-19,F,USA,Texas,Home,3,No,Website
+DEMO0201,Company,Demo201,Buyer,1982-12-19,F,Canada,Ontario,Home,4,Yes,Client
+DEMO0202,Individual,Demo202,Buyer,1956-12-19,F,Canada,British Columbia,Home,5,No,Website
+DEMO0203,Individual,Demo203,Buyer,1987-12-20,F,Canada,British Columbia,Investment,3,Yes,Website
+DEMO0204,Individual,Demo204,Buyer,1986-12-19,M,UK,England,Home,3,No,Website
+DEMO0205,Individual,Demo205,Buyer,1984-12-19,F,USA,Colorado,Home,3,Yes,Website
+DEMO0206,Individual,Demo206,Buyer,1988-12-19,M,USA,Nevada,Home,3,Yes,Website
+DEMO0207,Individual,Demo207,Buyer,1991-12-20,F,UK,England,Investment,5,No,Agency
+DEMO0208,Individual,Demo208,Buyer,1957-12-19,M,Australia,Victoria,Investment,3,Yes,Agency
+DEMO0209,Individual,Demo209,Buyer,1995-12-20,F,France,Provence,Home,4,No,Agency
+DEMO0210,Individual,Demo210,Buyer,1972-12-19,M,USA,California,Investment,5,Yes,Website
+DEMO0211,Company,Demo211,Buyer,1975-12-20,M,USA,Florida,Home,5,Yes,Agency
+DEMO0212,Individual,Demo212,Buyer,1981-12-19,M,UK,Scotland,Investment,3,Yes,Client
+DEMO0213,Individual,Demo213,Buyer,2004-12-19,F,Canada,Ontario,Home,3,Yes,Agency
+DEMO0214,Individual,Demo214,Buyer,1972-12-19,F,France,Provence,Home,5,Yes,Website
+DEMO0215,Individual,Demo215,Buyer,1979-12-20,F,France,Provence,Home,3,Yes,Website
+DEMO0216,Individual,Demo216,Buyer,1956-12-19,F,Australia,New South Wales,Investment,2,No,Agency
+DEMO0217,Individual,Demo217,Buyer,1985-12-19,F,USA,Nevada,Investment,3,Yes,Website
+DEMO0218,Individual,Demo218,Buyer,1992-12-19,M,USA,Florida,Home,4,Yes,Website
+DEMO0219,Individual,Demo219,Buyer,1973-12-19,M,USA,Colorado,Home,3,No,Website
+DEMO0220,Individual,Demo220,Buyer,1986-12-19,M,USA,Colorado,Investment,5,Yes,Agency
+DEMO0221,Individual,Demo221,Buyer,1985-12-19,F,Canada,British Columbia,Home,3,Yes,Website
+DEMO0222,Individual,Demo222,Buyer,1969-12-19,M,UK,Scotland,Investment,3,No,Agency
+DEMO0223,Company,Demo223,Buyer,1975-12-20,F,USA,Florida,Home,2,No,Agency
+DEMO0224,Individual,Demo224,Buyer,1967-12-20,Other,USA,Colorado,Home,4,Yes,Website
+DEMO0225,Individual,Demo225,Buyer,1982-12-19,M,USA,Florida,Home,2,No,Agency
+DEMO0226,Individual,Demo226,Buyer,1963-12-20,Other,USA,Florida,Home,4,No,Website
+DEMO0227,Individual,Demo227,Buyer,1975-12-20,M,USA,Colorado,Home,3,Yes,Website
+DEMO0228,Individual,Demo228,Buyer,1959-12-20,M,USA,Nevada,Investment,5,No,Agency
+DEMO0229,Individual,Demo229,Buyer,1967-12-20,M,France,Ile-de-France,Investment,5,No,Agency
+DEMO0230,Individual,Demo230,Buyer,1989-12-19,M,UK,England,Investment,3,Yes,Website
+DEMO0231,Individual,Demo231,Buyer,1990-12-19,M,UK,England,Home,2,No,Agency
+DEMO0232,Individual,Demo232,Buyer,1983-12-20,M,Germany,Berlin,Home,4,Yes,Client
+DEMO0233,Individual,Demo233,Buyer,1953-12-19,M,Germany,Bavaria,Home,3,No,Agency
+DEMO0234,Individual,Demo234,Buyer,1998-12-19,F,UK,Scotland,Investment,3,No,Website
+DEMO0235,Individual,Demo235,Buyer,1970-12-19,F,USA,California,Investment,4,No,Agency
+DEMO0236,Individual,Demo236,Buyer,1973-12-19,F,UK,Scotland,Home,5,No,Website
+DEMO0237,Individual,Demo237,Buyer,1969-12-19,M,Australia,Victoria,Investment,5,Yes,Website
+DEMO0238,Individual,Demo238,Buyer,1966-12-19,M,Germany,Berlin,Investment,5,Yes,Agency
+DEMO0239,Individual,Demo239,Buyer,1994-12-19,M,UK,Scotland,Home,3,Yes,Website
+DEMO0240,Individual,Demo240,Buyer,1995-12-20,M,USA,Colorado,Home,4,Yes,Client
+DEMO0241,Individual,Demo241,Buyer,1961-12-19,M,USA,Colorado,Investment,5,No,Agency
+DEMO0242,Individual,Demo242,Buyer,1983-12-20,M,USA,California,Investment,5,No,Agency
+DEMO0243,Individual,Demo243,Buyer,1989-12-19,F,USA,Florida,Investment,3,Yes,Agency
+DEMO0244,Individual,Demo244,Buyer,1996-12-19,F,Canada,Ontario,Investment,4,No,Website
+DEMO0245,Individual,Demo245,Buyer,1965-12-19,F,USA,Colorado,Investment,4,No,Website
+DEMO0246,Individual,Demo246,Buyer,1959-12-20,M,USA,Florida,Home,4,No,Agency
+DEMO0247,Individual,Demo247,Buyer,1957-12-19,M,Germany,Bavaria,Home,4,No,Website
+DEMO0248,Individual,Demo248,Buyer,1992-12-19,F,USA,Texas,Home,2,Yes,Agency
+DEMO0249,Individual,Demo249,Buyer,1979-12-20,M,France,Provence,Investment,4,Yes,Client
+DEMO0250,Individual,Demo250,Buyer,1981-12-19,M,USA,Colorado,Home,4,Yes,Website
+DEMO0251,Individual,Demo251,Buyer,1976-12-19,F,Germany,Bavaria,Investment,3,No,Website
+DEMO0252,Individual,Demo252,Buyer,1954-12-19,F,USA,Texas,Investment,5,No,Client
+DEMO0253,Individual,Demo253,Buyer,1970-12-19,F,Canada,Ontario,Investment,3,Yes,Website
+DEMO0254,Individual,Demo254,Buyer,1985-12-19,M,France,Provence,Home,4,Yes,Website
+DEMO0255,Individual,Demo255,Buyer,1985-12-19,M,Canada,British Columbia,Investment,5,Yes,Agency
+DEMO0256,Individual,Demo256,Buyer,1953-12-19,F,Germany,Bavaria,Investment,5,No,Client
+DEMO0257,Individual,Demo257,Buyer,1957-12-19,F,UK,England,Home,4,No,Website
+DEMO0258,Individual,Demo258,Buyer,1990-12-19,M,USA,Florida,Home,5,Yes,Website
+DEMO0259,Individual,Demo259,Buyer,1995-12-20,M,USA,Florida,Home,3,Yes,Website
+DEMO0260,Individual,Demo260,Buyer,1972-12-19,F,France,Provence,Investment,5,Yes,Agency
+DEMO0261,Company,Demo261,Buyer,1997-12-19,M,USA,Florida,Home,4,No,Website
+DEMO0262,Individual,Demo262,Buyer,1967-12-20,F,France,Provence,Investment,3,No,Agency
+DEMO0263,Individual,Demo263,Buyer,1990-12-19,Other,Canada,Ontario,Home,3,Yes,Website
+DEMO0264,Company,Demo264,Buyer,1977-12-19,F,USA,Colorado,Home,2,Yes,Agency
+DEMO0265,Individual,Demo265,Buyer,1974-12-19,M,Canada,British Columbia,Home,5,Yes,Website
+DEMO0266,Individual,Demo266,Buyer,1989-12-19,F,USA,Florida,Home,5,Yes,Website
+DEMO0267,Individual,Demo267,Buyer,1974-12-19,F,USA,California,Home,4,Yes,Agency
+DEMO0268,Individual,Demo268,Buyer,2002-12-19,F,USA,Florida,Home,5,Yes,Agency
+DEMO0269,Individual,Demo269,Buyer,1989-12-19,M,Germany,Bavaria,Investment,2,No,Agency
+DEMO0270,Individual,Demo270,Buyer,1981-12-19,F,UK,Scotland,Home,5,Yes,Agency
+DEMO0271,Individual,Demo271,Buyer,1986-12-19,M,Germany,Berlin,Investment,5,No,Website
+DEMO0272,Individual,Demo272,Buyer,1987-12-20,M,UK,Scotland,Home,4,Yes,Website
+DEMO0273,Individual,Demo273,Buyer,1994-12-19,M,USA,Nevada,Home,4,No,Website
+DEMO0274,Individual,Demo274,Buyer,1957-12-19,M,Germany,Bavaria,Investment,5,No,Agency
+DEMO0275,Individual,Demo275,Buyer,1983-12-20,F,Australia,New South Wales,Investment,3,Yes,Agency
+DEMO0276,Individual,Demo276,Buyer,1990-12-19,F,USA,Colorado,Investment,2,No,Agency
+DEMO0277,Individual,Demo277,Buyer,1999-12-20,F,USA,Nevada,Investment,4,Yes,Client
+DEMO0278,Individual,Demo278,Buyer,1966-12-19,F,Australia,Victoria,Home,4,No,Website
+DEMO0279,Individual,Demo279,Buyer,1961-12-19,F,Canada,Ontario,Investment,5,No,Website
+DEMO0280,Individual,Demo280,Buyer,1974-12-19,F,France,Ile-de-France,Home,4,Yes,Website
+DEMO0281,Individual,Demo281,Buyer,1989-12-19,M,Canada,British Columbia,Home,3,No,Client
+DEMO0282,Individual,Demo282,Buyer,1982-12-19,F,UK,Scotland,Home,3,Yes,Website
+DEMO0283,Individual,Demo283,Buyer,1997-12-19,F,USA,Colorado,Investment,3,Yes,Website
+DEMO0284,Individual,Demo284,Buyer,1994-12-19,F,USA,Colorado,Home,2,Yes,Website
+DEMO0285,Individual,Demo285,Buyer,1967-12-20,M,USA,Texas,Investment,4,Yes,Website
+DEMO0286,Company,Demo286,Buyer,1972-12-19,F,USA,California,Home,2,No,Client
+DEMO0287,Individual,Demo287,Buyer,1984-12-19,Other,USA,Colorado,Home,4,No,Website
+DEMO0288,Individual,Demo288,Buyer,1983-12-20,F,UK,England,Investment,5,Yes,Agency
+DEMO0289,Individual,Demo289,Buyer,1976-12-19,M,Germany,Bavaria,Home,3,No,Client
+DEMO0290,Individual,Demo290,Buyer,1992-12-19,M,USA,Colorado,Home,2,No,Website
+DEMO0291,Individual,Demo291,Buyer,1961-12-19,F,Germany,Berlin,Investment,4,No,Website
+DEMO0292,Individual,Demo292,Buyer,1987-12-20,F,USA,Colorado,Investment,2,Yes,Website
+DEMO0293,Individual,Demo293,Buyer,1959-12-20,M,UK,England,Investment,3,No,Website
+DEMO0294,Individual,Demo294,Buyer,1996-12-19,M,France,Provence,Home,4,Yes,Agency
+DEMO0295,Individual,Demo295,Buyer,1958-12-19,F,Australia,Victoria,Home,3,No,Agency
+DEMO0296,Individual,Demo296,Buyer,1969-12-19,M,USA,Texas,Home,4,No,Agency
+DEMO0297,Individual,Demo297,Buyer,1966-12-19,M,Germany,Bavaria,Investment,5,No,Website
+DEMO0298,Individual,Demo298,Buyer,1971-12-20,M,USA,Florida,Home,3,No,Website
+DEMO0299,Company,Demo299,Buyer,1988-12-19,F,Canada,British Columbia,Investment,4,Yes,Agency
+DEMO0300,Individual,Demo300,Buyer,1992-12-19,F,Canada,Ontario,Home,2,No,Website
+DEMO0301,Individual,Demo301,Buyer,1976-12-19,M,France,Ile-de-France,Investment,3,No,Client
+DEMO0302,Individual,Demo302,Buyer,1991-12-20,F,USA,Florida,Home,3,Yes,Website
+DEMO0303,Individual,Demo303,Buyer,1987-12-20,F,UK,Scotland,Investment,5,No,Website
+DEMO0304,Individual,Demo304,Buyer,1954-12-19,F,Australia,New South Wales,Home,4,Yes,Client
+DEMO0305,Individual,Demo305,Buyer,1972-12-19,M,France,Ile-de-France,Investment,4,No,Website
+DEMO0306,Individual,Demo306,Buyer,1988-12-19,F,Germany,Bavaria,Investment,5,No,Website
+DEMO0307,Individual,Demo307,Buyer,1974-12-19,F,UK,Scotland,Investment,3,Yes,Website
+DEMO0308,Individual,Demo308,Buyer,1978-12-19,M,Germany,Bavaria,Investment,3,No,Client
+DEMO0309,Individual,Demo309,Buyer,1979-12-20,M,USA,California,Home,4,Yes,Agency
+DEMO0310,Individual,Demo310,Buyer,1994-12-19,M,Canada,British Columbia,Home,3,Yes,Client
+DEMO0311,Individual,Demo311,Buyer,1959-12-20,F,France,Ile-de-France,Home,5,Yes,Website
+DEMO0312,Individual,Demo312,Buyer,1996-12-19,F,Australia,New South Wales,Home,2,No,Agency
+DEMO0313,Individual,Demo313,Buyer,1987-12-20,F,USA,California,Home,5,No,Agency
+DEMO0314,Individual,Demo314,Buyer,1987-12-20,F,USA,Nevada,Home,4,Yes,Website
+DEMO0315,Individual,Demo315,Buyer,1997-12-19,F,USA,Nevada,Home,2,No,Client
+DEMO0316,Individual,Demo316,Buyer,1978-12-19,M,USA,Nevada,Home,2,No,Website
+DEMO0317,Individual,Demo317,Buyer,1970-12-19,M,USA,Florida,Home,2,No,Agency
+DEMO0318,Individual,Demo318,Buyer,1975-12-20,F,France,Ile-de-France,Investment,2,No,Website
+DEMO0319,Company,Demo319,Buyer,1993-12-19,F,USA,Colorado,Home,2,No,Agency
+DEMO0320,Individual,Demo320,Buyer,1958-12-19,Other,Germany,Bavaria,Home,5,Yes,Agency
+DEMO0321,Individual,Demo321,Buyer,1974-12-19,F,Germany,Berlin,Home,5,No,Agency
+DEMO0322,Individual,Demo322,Buyer,1987-12-20,M,Australia,Victoria,Home,3,Yes,Client
+DEMO0323,Individual,Demo323,Buyer,1995-12-20,M,USA,Florida,Home,3,Yes,Website
+DEMO0324,Individual,Demo324,Buyer,1972-12-19,M,Canada,British Columbia,Investment,2,No,Agency
+DEMO0325,Individual,Demo325,Buyer,1965-12-19,F,Australia,Victoria,Home,4,Yes,Agency
+DEMO0326,Individual,Demo326,Buyer,1976-12-19,F,France,Provence,Investment,4,No,Website
+DEMO0327,Individual,Demo327,Buyer,1966-12-19,M,UK,Scotland,Investment,5,Yes,Website
+DEMO0328,Individual,Demo328,Buyer,1982-12-19,F,Germany,Bavaria,Home,3,No,Website
+DEMO0329,Individual,Demo329,Buyer,1968-12-19,M,Australia,New South Wales,Investment,3,No,Website
+DEMO0330,Individual,Demo330,Buyer,1982-12-19,Other,USA,Colorado,Investment,4,No,Agency
+DEMO0331,Individual,Demo331,Buyer,1971-12-20,M,UK,Scotland,Investment,3,Yes,Website
+DEMO0332,Individual,Demo332,Buyer,1995-12-20,F,USA,California,Home,4,Yes,Agency
+DEMO0333,Individual,Demo333,Buyer,1964-12-19,M,Australia,New South Wales,Investment,2,No,Agency
+DEMO0334,Individual,Demo334,Buyer,1957-12-19,F,Canada,Ontario,Home,4,No,Website
+DEMO0335,Individual,Demo335,Buyer,1989-12-19,F,USA,Colorado,Home,4,Yes,Agency
+DEMO0336,Individual,Demo336,Buyer,1964-12-19,F,Canada,British Columbia,Investment,3,No,Website
+DEMO0337,Individual,Demo337,Buyer,1989-12-19,F,Australia,New South Wales,Investment,3,No,Website
+DEMO0338,Individual,Demo338,Buyer,1966-12-19,F,Canada,Ontario,Investment,2,No,Website
+DEMO0339,Individual,Demo339,Buyer,1996-12-19,M,Canada,British Columbia,Home,2,Yes,Agency
+DEMO0340,Individual,Demo340,Buyer,1964-12-19,M,Germany,Bavaria,Investment,5,No,Website
+DEMO0341,Individual,Demo341,Buyer,1974-12-19,F,USA,California,Home,2,Yes,Agency
+DEMO0342,Individual,Demo342,Buyer,1962-12-19,M,UK,Scotland,Home,5,No,Agency
+DEMO0343,Individual,Demo343,Buyer,1969-12-19,M,France,Ile-de-France,Home,4,Yes,Website
+DEMO0344,Individual,Demo344,Buyer,1967-12-20,M,Canada,British Columbia,Investment,3,No,Agency
+DEMO0345,Individual,Demo345,Buyer,1985-12-19,M,UK,Scotland,Investment,3,Yes,Website
+DEMO0346,Individual,Demo346,Buyer,1975-12-20,F,France,Ile-de-France,Investment,2,Yes,Client
+DEMO0347,Individual,Demo347,Buyer,1961-12-19,M,UK,England,Investment,5,Yes,Client
+DEMO0348,Individual,Demo348,Buyer,1987-12-20,M,USA,California,Home,3,No,Client
+DEMO0349,Individual,Demo349,Buyer,1978-12-19,M,USA,Nevada,Investment,2,Yes,Client
+DEMO0350,Individual,Demo350,Buyer,1991-12-20,M,France,Provence,Home,5,Yes,Website
+DEMO0351,Individual,Demo351,Buyer,1970-12-19,F,Canada,British Columbia,Home,2,No,Client
+DEMO0352,Individual,Demo352,Buyer,1991-12-20,F,France,Ile-de-France,Home,3,Yes,Client
+DEMO0353,Individual,Demo353,Buyer,1983-12-20,F,Australia,New South Wales,Investment,5,No,Agency
+DEMO0354,Individual,Demo354,Buyer,1975-12-20,F,UK,England,Investment,3,Yes,Website
+DEMO0355,Individual,Demo355,Buyer,1971-12-20,M,France,Ile-de-France,Investment,3,No,Agency
+DEMO0356,Individual,Demo356,Buyer,1968-12-19,F,USA,California,Investment,2,No,Agency
+DEMO0357,Individual,Demo357,Buyer,1975-12-20,M,Canada,Ontario,Investment,5,No,Website
+DEMO0358,Individual,Demo358,Buyer,1982-12-19,M,UK,Scotland,Investment,5,No,Website
+DEMO0359,Individual,Demo359,Buyer,1971-12-20,M,France,Ile-de-France,Investment,5,No,Agency
+DEMO0360,Individual,Demo360,Buyer,1978-12-19,M,Germany,Bavaria,Investment,4,Yes,Website
+DEMO0361,Individual,Demo361,Buyer,1964-12-19,F,France,Provence,Investment,4,No,Client
+DEMO0362,Individual,Demo362,Buyer,1988-12-19,M,USA,Colorado,Home,4,No,Agency
+DEMO0363,Company,Demo363,Buyer,1972-12-19,M,Canada,Ontario,Home,3,No,Agency
+DEMO0364,Individual,Demo364,Buyer,1994-12-19,F,UK,Scotland,Home,2,Yes,Website
+DEMO0365,Individual,Demo365,Buyer,1963-12-20,F,Canada,British Columbia,Home,3,No,Website
+DEMO0366,Individual,Demo366,Buyer,1971-12-20,F,USA,California,Investment,2,Yes,Website
+DEMO0367,Individual,Demo367,Buyer,1973-12-19,M,France,Provence,Home,4,No,Client
+DEMO0368,Individual,Demo368,Buyer,1960-12-19,F,USA,Texas,Investment,5,No,Agency
+DEMO0369,Individual,Demo369,Buyer,2004-12-19,M,USA,Florida,Home,5,No,Website
+DEMO0370,Individual,Demo370,Buyer,1959-12-20,M,Australia,New South Wales,Investment,5,No,Website
+DEMO0371,Individual,Demo371,Buyer,1977-12-19,M,UK,Scotland,Investment,3,No,Website
+DEMO0372,Individual,Demo372,Buyer,1991-12-20,F,Canada,British Columbia,Home,5,No,Website
+DEMO0373,Individual,Demo373,Buyer,1984-12-19,F,Germany,Bavaria,Home,3,No,Client
+DEMO0374,Individual,Demo374,Buyer,1985-12-19,M,France,Provence,Home,5,Yes,Website
+DEMO0375,Individual,Demo375,Buyer,1991-12-20,M,Australia,Victoria,Home,2,Yes,Website
+DEMO0376,Individual,Demo376,Buyer,1974-12-19,F,UK,England,Home,5,Yes,Client
+DEMO0377,Individual,Demo377,Buyer,1959-12-20,M,Germany,Bavaria,Investment,3,No,Agency
+DEMO0378,Individual,Demo378,Buyer,1974-12-19,M,UK,England,Investment,2,No,Website
+DEMO0379,Individual,Demo379,Buyer,1980-12-19,M,Germany,Bavaria,Home,2,Yes,Website
+DEMO0380,Individual,Demo380,Buyer,1987-12-20,F,USA,Nevada,Investment,5,Yes,Website
+DEMO0381,Individual,Demo381,Buyer,1967-12-20,M,UK,Scotland,Home,2,Yes,Website
+DEMO0382,Individual,Demo382,Buyer,1964-12-19,F,USA,Colorado,Investment,5,No,Website
+DEMO0383,Individual,Demo383,Buyer,1954-12-19,M,UK,England,Investment,4,Yes,Client
+DEMO0384,Individual,Demo384,Buyer,1970-12-19,F,UK,Scotland,Home,4,No,Website
+DEMO0385,Individual,Demo385,Buyer,1967-12-20,F,USA,Nevada,Investment,2,No,Agency
+DEMO0386,Individual,Demo386,Buyer,1966-12-19,F,USA,Nevada,Home,4,No,Website
+DEMO0387,Individual,Demo387,Buyer,1966-12-19,F,France,Ile-de-France,Investment,2,Yes,Agency
+DEMO0388,Individual,Demo388,Buyer,1957-12-19,M,UK,Scotland,Investment,5,No,Agency
+DEMO0389,Individual,Demo389,Buyer,1978-12-19,M,Canada,Ontario,Home,5,No,Website
+DEMO0390,Individual,Demo390,Buyer,1976-12-19,M,France,Provence,Home,5,No,Client
+DEMO0391,Individual,Demo391,Buyer,1978-12-19,M,Canada,British Columbia,Investment,4,Yes,Website
+DEMO0392,Individual,Demo392,Buyer,1985-12-19,F,USA,Florida,Home,2,Yes,Client
+DEMO0393,Individual,Demo393,Buyer,1971-12-20,F,UK,Scotland,Investment,2,No,Website
+DEMO0394,Individual,Demo394,Buyer,1969-12-19,F,UK,England,Home,3,No,Website
+DEMO0395,Individual,Demo395,Buyer,1988-12-19,M,USA,Florida,Home,5,No,Client
+DEMO0396,Individual,Demo396,Buyer,1970-12-19,M,Germany,Berlin,Investment,5,No,Client
+DEMO0397,Individual,Demo397,Buyer,1972-12-19,M,USA,Florida,Home,5,No,Website
+DEMO0398,Individual,Demo398,Buyer,1996-12-19,M,USA,Nevada,Home,4,Yes,Agency
+DEMO0399,Individual,Demo399,Buyer,1968-12-19,F,Germany,Bavaria,Investment,5,Yes,Website
+DEMO0400,Individual,Demo400,Buyer,1986-12-19,M,USA,California,Home,2,No,Website
+DEMO0401,Individual,Demo401,Buyer,1983-12-20,M,UK,England,Home,2,Yes,Agency
+DEMO0402,Individual,Demo402,Buyer,1969-12-19,F,France,Ile-de-France,Home,4,No,Website
+DEMO0403,Individual,Demo403,Buyer,1968-12-19,F,Australia,Victoria,Investment,4,No,Website
+DEMO0404,Individual,Demo404,Buyer,1994-12-19,M,Canada,British Columbia,Home,2,No,Agency
+DEMO0405,Individual,Demo405,Buyer,1976-12-19,F,Australia,Victoria,Investment,4,No,Website
+DEMO0406,Individual,Demo406,Buyer,1956-12-19,M,UK,Scotland,Home,4,No,Website
+DEMO0407,Individual,Demo407,Buyer,1984-12-19,M,USA,Colorado,Home,2,No,Website
+DEMO0408,Individual,Demo408,Buyer,1980-12-19,Other,Germany,Berlin,Home,4,Yes,Website
+DEMO0409,Individual,Demo409,Buyer,1993-12-19,M,USA,California,Home,5,No,Website
+DEMO0410,Individual,Demo410,Buyer,1979-12-20,F,Australia,New South Wales,Investment,3,No,Agency
+DEMO0411,Individual,Demo411,Buyer,1965-12-19,F,Canada,British Columbia,Investment,4,No,Website
+DEMO0412,Individual,Demo412,Buyer,1980-12-19,M,USA,Nevada,Investment,5,No,Client
+DEMO0413,Individual,Demo413,Buyer,1991-12-20,F,USA,Nevada,Home,5,No,Website
+DEMO0414,Individual,Demo414,Buyer,1964-12-19,F,Canada,British Columbia,Home,4,Yes,Client
+DEMO0415,Individual,Demo415,Buyer,1986-12-19,M,USA,Texas,Investment,4,Yes,Agency
+DEMO0416,Individual,Demo416,Buyer,1972-12-19,M,USA,Nevada,Home,2,Yes,Website
+DEMO0417,Individual,Demo417,Buyer,1995-12-20,F,USA,Colorado,Home,2,Yes,Website
+DEMO0418,Individual,Demo418,Buyer,1971-12-20,F,France,Provence,Investment,3,No,Agency
+DEMO0419,Individual,Demo419,Buyer,1974-12-19,M,Australia,New South Wales,Home,5,Yes,Website
+DEMO0420,Individual,Demo420,Buyer,1962-12-19,F,UK,England,Home,3,Yes,Agency
+DEMO0421,Individual,Demo421,Buyer,1962-12-19,M,USA,Florida,Home,2,Yes,Website
+DEMO0422,Individual,Demo422,Buyer,2001-12-19,F,USA,California,Home,4,Yes,Client
+DEMO0423,Individual,Demo423,Buyer,1986-12-19,F,Australia,Victoria,Home,5,Yes,Website
+DEMO0424,Individual,Demo424,Buyer,1998-12-19,F,USA,Nevada,Home,3,Yes,Agency
+DEMO0425,Individual,Demo425,Buyer,1977-12-19,F,USA,California,Home,3,No,Client
+DEMO0426,Individual,Demo426,Buyer,1960-12-19,M,USA,Florida,Home,4,No,Website
+DEMO0427,Individual,Demo427,Buyer,1982-12-19,M,USA,Florida,Investment,3,No,Website
+DEMO0428,Individual,Demo428,Buyer,1954-12-19,F,Australia,New South Wales,Investment,4,No,Website
+DEMO0429,Individual,Demo429,Buyer,1977-12-19,M,Germany,Berlin,Home,3,No,Website
+DEMO0430,Individual,Demo430,Buyer,1965-12-19,M,UK,Scotland,Investment,3,No,Website
+DEMO0431,Individual,Demo431,Buyer,1961-12-19,M,France,Ile-de-France,Investment,5,No,Agency
+DEMO0432,Individual,Demo432,Buyer,1990-12-19,M,USA,Florida,Investment,4,Yes,Website
+DEMO0433,Individual,Demo433,Buyer,1967-12-20,M,UK,England,Home,4,Yes,Agency
+DEMO0434,Individual,Demo434,Buyer,1974-12-19,M,USA,Colorado,Home,4,No,Client
+DEMO0435,Individual,Demo435,Buyer,1983-12-20,M,USA,California,Home,4,Yes,Website
+DEMO0436,Individual,Demo436,Buyer,1986-12-19,F,USA,Texas,Home,3,No,Agency
+DEMO0437,Individual,Demo437,Buyer,1985-12-19,M,UK,England,Home,3,No,Agency
+DEMO0438,Individual,Demo438,Buyer,1978-12-19,M,UK,Scotland,Investment,5,No,Client
+DEMO0439,Individual,Demo439,Buyer,1981-12-19,Other,UK,Scotland,Investment,3,No,Website
+DEMO0440,Individual,Demo440,Buyer,1982-12-19,F,Canada,British Columbia,Investment,3,No,Agency
+DEMO0441,Individual,Demo441,Buyer,1966-12-19,F,Canada,Ontario,Investment,3,No,Agency
+DEMO0442,Individual,Demo442,Buyer,1980-12-19,F,USA,California,Home,3,Yes,Website
+DEMO0443,Individual,Demo443,Buyer,1966-12-19,M,USA,Florida,Investment,4,No,Website
+DEMO0444,Individual,Demo444,Buyer,1987-12-20,M,USA,Texas,Home,2,No,Website
+DEMO0445,Individual,Demo445,Buyer,1990-12-19,Other,USA,Colorado,Home,3,No,Website
+DEMO0446,Individual,Demo446,Buyer,1963-12-20,M,France,Ile-de-France,Investment,4,No,Website
+DEMO0447,Individual,Demo447,Buyer,1969-12-19,F,Germany,Bavaria,Investment,4,Yes,Website
+DEMO0448,Individual,Demo448,Buyer,1969-12-19,F,USA,Florida,Investment,4,Yes,Client
+DEMO0449,Individual,Demo449,Buyer,1992-12-19,M,USA,Colorado,Investment,2,Yes,Agency
+DEMO0450,Individual,Demo450,Buyer,1981-12-19,F,USA,Nevada,Home,2,No,Website
+DEMO0451,Individual,Demo451,Buyer,1994-12-19,F,UK,England,Home,2,No,Website
+DEMO0452,Individual,Demo452,Buyer,1967-12-20,M,UK,England,Investment,3,No,Website
+DEMO0453,Individual,Demo453,Buyer,1961-12-19,F,Australia,Victoria,Investment,2,Yes,Client
+DEMO0454,Individual,Demo454,Buyer,1992-12-19,M,USA,Nevada,Investment,4,Yes,Website
+DEMO0455,Individual,Demo455,Buyer,1975-12-20,F,France,Ile-de-France,Investment,2,Yes,Agency
+DEMO0456,Individual,Demo456,Buyer,1984-12-19,M,Germany,Berlin,Home,2,No,Client
+DEMO0457,Individual,Demo457,Buyer,1974-12-19,M,UK,Scotland,Investment,5,No,Agency
+DEMO0458,Individual,Demo458,Buyer,1982-12-19,F,Australia,New South Wales,Investment,3,Yes,Client
+DEMO0459,Individual,Demo459,Buyer,1974-12-19,M,UK,Scotland,Investment,4,No,Website
+DEMO0460,Individual,Demo460,Buyer,1953-12-19,F,Australia,Victoria,Investment,2,Yes,Agency
+DEMO0461,Individual,Demo461,Buyer,1991-12-20,F,France,Ile-de-France,Investment,3,No,Agency
+DEMO0462,Individual,Demo462,Buyer,1991-12-20,M,Australia,New South Wales,Home,3,Yes,Agency
+DEMO0463,Individual,Demo463,Buyer,1967-12-20,M,Canada,British Columbia,Investment,5,Yes,Agency
+DEMO0464,Individual,Demo464,Buyer,1974-12-19,F,France,Provence,Home,3,No,Agency
+DEMO0465,Individual,Demo465,Buyer,1981-12-19,F,USA,California,Investment,4,Yes,Website
+DEMO0466,Individual,Demo466,Buyer,1972-12-19,F,France,Provence,Home,2,No,Website
+DEMO0467,Individual,Demo467,Buyer,1985-12-19,M,Canada,Ontario,Investment,2,No,Agency
+DEMO0468,Individual,Demo468,Buyer,1968-12-19,M,USA,Colorado,Home,3,No,Website
+DEMO0469,Company,Demo469,Buyer,1975-12-20,M,USA,Nevada,Home,4,No,Website
+DEMO0470,Individual,Demo470,Buyer,1979-12-20,M,Canada,British Columbia,Investment,4,Yes,Website
+DEMO0471,Individual,Demo471,Buyer,1972-12-19,M,UK,England,Home,2,No,Website
+DEMO0472,Individual,Demo472,Buyer,2000-12-19,M,USA,Texas,Investment,3,No,Agency
+DEMO0473,Individual,Demo473,Buyer,1985-12-19,F,USA,California,Home,5,Yes,Agency
+DEMO0474,Individual,Demo474,Buyer,1994-12-19,F,USA,Colorado,Home,5,Yes,Agency
+DEMO0475,Individual,Demo475,Buyer,1988-12-19,M,France,Ile-de-France,Home,3,Yes,Website
+DEMO0476,Individual,Demo476,Buyer,1985-12-19,F,USA,Colorado,Home,5,Yes,Website
+DEMO0477,Individual,Demo477,Buyer,1995-12-20,F,UK,England,Home,2,Yes,Website
+DEMO0478,Individual,Demo478,Buyer,1969-12-19,M,UK,Scotland,Investment,5,No,Website
+DEMO0479,Individual,Demo479,Buyer,1973-12-19,F,UK,England,Investment,3,No,Website
+DEMO0480,Company,Demo480,Buyer,1994-12-19,M,USA,Florida,Home,3,No,Agency
+DEMO0481,Individual,Demo481,Buyer,1988-12-19,F,USA,Texas,Home,3,Yes,Website
+DEMO0482,Individual,Demo482,Buyer,1985-12-19,Other,USA,Texas,Home,5,Yes,Website
+DEMO0483,Individual,Demo483,Buyer,1976-12-19,M,Australia,Victoria,Home,3,No,Website
+DEMO0484,Individual,Demo484,Buyer,2002-12-19,M,Germany,Bavaria,Home,5,No,Website
+DEMO0485,Individual,Demo485,Buyer,1982-12-19,Other,Germany,Bavaria,Home,2,Yes,Website
+DEMO0486,Individual,Demo486,Buyer,1998-12-19,F,USA,California,Home,3,No,Website
+DEMO0487,Individual,Demo487,Buyer,1975-12-20,M,Germany,Berlin,Investment,3,No,Website
+DEMO0488,Individual,Demo488,Buyer,1989-12-19,F,UK,Scotland,Home,4,Yes,Website
+DEMO0489,Individual,Demo489,Buyer,1962-12-19,M,France,Provence,Investment,2,No,Agency
+DEMO0490,Individual,Demo490,Buyer,1985-12-19,M,Germany,Berlin,Investment,4,No,Website
+DEMO0491,Individual,Demo491,Buyer,1969-12-19,F,Canada,Ontario,Investment,2,Yes,Website
+DEMO0492,Individual,Demo492,Buyer,1984-12-19,M,Australia,Victoria,Investment,3,No,Website
+DEMO0493,Individual,Demo493,Buyer,1974-12-19,M,USA,Florida,Investment,4,Yes,Agency
+DEMO0494,Individual,Demo494,Buyer,1966-12-19,F,USA,Texas,Home,4,Yes,Agency
+DEMO0495,Individual,Demo495,Buyer,1981-12-19,F,France,Ile-de-France,Investment,2,No,Website
+DEMO0496,Individual,Demo496,Buyer,1982-12-19,M,France,Provence,Home,2,No,Agency
+DEMO0497,Individual,Demo497,Buyer,1985-12-19,M,Germany,Berlin,Home,5,Yes,Client
+DEMO0498,Company,Demo498,Buyer,1985-12-19,F,USA,Colorado,Home,3,Yes,Website
+DEMO0499,Individual,Demo499,Buyer,2001-12-19,M,USA,California,Investment,3,No,Website
+DEMO0500,Individual,Demo500,Buyer,1967-12-20,M,France,Provence,Investment,2,No,Website
+DEMO0501,Individual,Demo501,Buyer,1976-12-19,F,UK,Scotland,Investment,3,No,Client
+DEMO0502,Individual,Demo502,Buyer,1979-12-20,F,Germany,Berlin,Investment,5,No,Website
+DEMO0503,Individual,Demo503,Buyer,1975-12-20,F,UK,England,Home,4,No,Agency
+DEMO0504,Individual,Demo504,Buyer,1989-12-19,F,USA,Colorado,Home,2,No,Client
+DEMO0505,Individual,Demo505,Buyer,1972-12-19,F,Australia,New South Wales,Investment,2,No,Website
+DEMO0506,Individual,Demo506,Buyer,1973-12-19,M,UK,Scotland,Home,5,No,Client
+DEMO0507,Individual,Demo507,Buyer,1985-12-19,M,USA,California,Home,2,No,Website
+DEMO0508,Individual,Demo508,Buyer,1963-12-20,F,USA,Florida,Home,3,No,Website
+DEMO0509,Individual,Demo509,Buyer,1983-12-20,Other,USA,Nevada,Home,5,No,Website
+DEMO0510,Individual,Demo510,Buyer,1979-12-20,M,USA,Texas,Home,3,Yes,Client
+DEMO0511,Individual,Demo511,Buyer,1987-12-20,Other,USA,Texas,Home,4,Yes,Website
+DEMO0512,Individual,Demo512,Buyer,1967-12-20,F,UK,Scotland,Home,4,Yes,Website
+DEMO0513,Individual,Demo513,Buyer,1981-12-19,F,Germany,Bavaria,Investment,2,Yes,Agency
+DEMO0514,Individual,Demo514,Buyer,1983-12-20,F,USA,Texas,Home,2,Yes,Website
+DEMO0515,Individual,Demo515,Buyer,1971-12-20,F,Germany,Bavaria,Home,3,Yes,Website
+DEMO0516,Individual,Demo516,Buyer,1983-12-20,F,France,Ile-de-France,Home,4,Yes,Website
+DEMO0517,Individual,Demo517,Buyer,1981-12-19,M,Germany,Bavaria,Home,3,Yes,Website
+DEMO0518,Individual,Demo518,Buyer,1986-12-19,F,USA,Texas,Investment,4,No,Client
+DEMO0519,Individual,Demo519,Buyer,1989-12-19,F,USA,Colorado,Home,5,No,Website
+DEMO0520,Individual,Demo520,Buyer,1958-12-19,F,Germany,Bavaria,Investment,4,No,Website
+DEMO0521,Individual,Demo521,Buyer,1973-12-19,F,USA,Nevada,Home,3,No,Client
+DEMO0522,Individual,Demo522,Buyer,1981-12-19,F,France,Ile-de-France,Investment,4,Yes,Agency
+DEMO0523,Individual,Demo523,Buyer,1986-12-19,F,USA,Colorado,Investment,2,Yes,Website
+DEMO0524,Individual,Demo524,Buyer,1981-12-19,M,France,Provence,Home,5,Yes,Agency
+DEMO0525,Individual,Demo525,Buyer,1979-12-20,M,USA,Nevada,Home,4,Yes,Client
+DEMO0526,Individual,Demo526,Buyer,1979-12-20,M,USA,California,Home,2,Yes,Website
+DEMO0527,Individual,Demo527,Buyer,1962-12-19,M,Germany,Bavaria,Home,5,Yes,Client
+DEMO0528,Individual,Demo528,Buyer,1970-12-19,F,Canada,Ontario,Investment,3,No,Website
+DEMO0529,Individual,Demo529,Buyer,1975-12-20,F,USA,Colorado,Investment,2,Yes,Website
+DEMO0530,Individual,Demo530,Buyer,1990-12-19,M,USA,California,Home,4,Yes,Website
+DEMO0531,Individual,Demo531,Buyer,1966-12-19,M,USA,California,Investment,5,Yes,Client
+DEMO0532,Individual,Demo532,Buyer,1967-12-20,F,UK,Scotland,Home,5,Yes,Agency
+DEMO0533,Individual,Demo533,Buyer,1972-12-19,F,USA,Florida,Home,2,Yes,Agency
+DEMO0534,Individual,Demo534,Buyer,1971-12-20,M,UK,Scotland,Investment,3,No,Agency
+DEMO0535,Individual,Demo535,Buyer,1987-12-20,F,USA,California,Investment,4,Yes,Website
+DEMO0536,Individual,Demo536,Buyer,2000-12-19,M,Canada,Ontario,Home,3,No,Website
+DEMO0537,Individual,Demo537,Buyer,1990-12-19,M,USA,Colorado,Investment,5,No,Website
+DEMO0538,Individual,Demo538,Buyer,1989-12-19,M,USA,Texas,Investment,3,Yes,Agency
+DEMO0539,Individual,Demo539,Buyer,1988-12-19,F,France,Ile-de-France,Home,3,No,Website
+DEMO0540,Individual,Demo540,Buyer,1970-12-19,F,Canada,Ontario,Investment,5,No,Agency
+DEMO0541,Individual,Demo541,Buyer,1950-12-19,F,USA,Nevada,Investment,4,Yes,Agency
+DEMO0542,Individual,Demo542,Buyer,1967-12-20,M,Australia,Victoria,Investment,4,No,Website
+DEMO0543,Individual,Demo543,Buyer,1974-12-19,F,Germany,Berlin,Home,3,No,Website
+DEMO0544,Individual,Demo544,Buyer,1964-12-19,F,Germany,Bavaria,Investment,3,No,Website
+DEMO0545,Individual,Demo545,Buyer,1995-12-20,M,USA,Florida,Home,2,Yes,Agency
+DEMO0546,Individual,Demo546,Buyer,2002-12-19,F,USA,California,Investment,3,No,Website
+DEMO0547,Individual,Demo547,Buyer,1996-12-19,F,USA,Texas,Home,3,Yes,Website
+DEMO0548,Individual,Demo548,Buyer,2001-12-19,F,France,Ile-de-France,Home,4,Yes,Website
+DEMO0549,Individual,Demo549,Buyer,1980-12-19,F,Germany,Bavaria,Investment,2,Yes,Agency
+DEMO0550,Individual,Demo550,Buyer,1990-12-19,M,UK,Scotland,Home,4,Yes,Website
+DEMO0551,Individual,Demo551,Buyer,1968-12-19,M,UK,Scotland,Investment,4,No,Client
+DEMO0552,Individual,Demo552,Buyer,1970-12-19,F,UK,England,Home,4,Yes,Website
+DEMO0553,Individual,Demo553,Buyer,1985-12-19,F,France,Ile-de-France,Home,2,Yes,Client
+DEMO0554,Individual,Demo554,Buyer,1968-12-19,Other,France,Ile-de-France,Home,3,No,Website
+DEMO0555,Individual,Demo555,Buyer,1975-12-20,F,Germany,Berlin,Home,2,Yes,Agency
+DEMO0556,Individual,Demo556,Buyer,1986-12-19,F,USA,California,Home,4,Yes,Website
+DEMO0557,Individual,Demo557,Buyer,1990-12-19,M,USA,Texas,Home,5,Yes,Website
+DEMO0558,Individual,Demo558,Buyer,1975-12-20,F,UK,England,Investment,3,Yes,Website
+DEMO0559,Individual,Demo559,Buyer,1981-12-19,F,Germany,Berlin,Investment,2,Yes,Agency
+DEMO0560,Individual,Demo560,Buyer,1978-12-19,F,UK,Scotland,Investment,5,No,Client
+DEMO0561,Individual,Demo561,Buyer,1987-12-20,F,UK,England,Investment,4,No,Website
+DEMO0562,Individual,Demo562,Buyer,2001-12-19,M,UK,Scotland,Home,5,Yes,Website
+DEMO0563,Individual,Demo563,Buyer,1970-12-19,M,Germany,Berlin,Home,5,No,Website
+DEMO0564,Individual,Demo564,Buyer,1977-12-19,F,Canada,British Columbia,Investment,4,No,Website
+DEMO0565,Individual,Demo565,Buyer,1983-12-20,F,USA,Nevada,Investment,5,Yes,Client
+DEMO0566,Individual,Demo566,Buyer,1979-12-20,M,Canada,British Columbia,Home,2,No,Website
+DEMO0567,Individual,Demo567,Buyer,1985-12-19,F,Australia,New South Wales,Investment,3,No,Agency
+DEMO0568,Individual,Demo568,Buyer,1981-12-19,M,USA,Colorado,Home,3,Yes,Website
+DEMO0569,Individual,Demo569,Buyer,1999-12-20,M,USA,Colorado,Home,5,Yes,Website
+DEMO0570,Individual,Demo570,Buyer,1985-12-19,F,Germany,Bavaria,Investment,2,No,Website
+DEMO0571,Individual,Demo571,Buyer,1988-12-19,F,USA,Texas,Home,2,Yes,Website
+DEMO0572,Individual,Demo572,Buyer,1973-12-19,M,Germany,Bavaria,Home,3,No,Agency
+DEMO0573,Individual,Demo573,Buyer,1979-12-20,F,Germany,Berlin,Investment,2,No,Agency
+DEMO0574,Individual,Demo574,Buyer,1966-12-19,F,Canada,British Columbia,Home,3,No,Website
+DEMO0575,Company,Demo575,Buyer,1973-12-19,M,Australia,New South Wales,Investment,3,No,Website
+DEMO0576,Individual,Demo576,Buyer,1969-12-19,M,UK,England,Investment,3,Yes,Website
+DEMO0577,Individual,Demo577,Buyer,1957-12-19,F,USA,Florida,Home,4,Yes,Agency
+DEMO0578,Individual,Demo578,Buyer,1976-12-19,F,Australia,New South Wales,Investment,3,No,Website
+DEMO0579,Individual,Demo579,Buyer,1971-12-20,M,Canada,Ontario,Home,3,No,Agency
+DEMO0580,Individual,Demo580,Buyer,1984-12-19,M,USA,Florida,Home,2,Yes,Agency
+DEMO0581,Individual,Demo581,Buyer,1980-12-19,M,France,Provence,Investment,4,Yes,Website
+DEMO0582,Individual,Demo582,Buyer,1979-12-20,M,France,Provence,Investment,3,No,Client
+DEMO0583,Individual,Demo583,Buyer,1974-12-19,M,France,Provence,Home,5,No,Website
+DEMO0584,Individual,Demo584,Buyer,1994-12-19,F,Canada,British Columbia,Investment,5,Yes,Agency
+DEMO0585,Individual,Demo585,Buyer,1981-12-19,M,Canada,British Columbia,Home,3,No,Agency
+DEMO0586,Individual,Demo586,Buyer,1954-12-19,M,Canada,Ontario,Investment,5,Yes,Agency
+DEMO0587,Individual,Demo587,Buyer,1989-12-19,F,USA,California,Investment,2,Yes,Website
+DEMO0588,Individual,Demo588,Buyer,1988-12-19,M,USA,Colorado,Home,3,Yes,Website
+DEMO0589,Individual,Demo589,Buyer,1988-12-19,F,USA,Florida,Investment,2,Yes,Agency
+DEMO0590,Individual,Demo590,Buyer,2003-12-20,F,France,Provence,Home,3,No,Website
+DEMO0591,Individual,Demo591,Buyer,1970-12-19,F,France,Ile-de-France,Investment,5,No,Client
+DEMO0592,Individual,Demo592,Buyer,1980-12-19,F,UK,Scotland,Home,3,No,Client
+DEMO0593,Individual,Demo593,Buyer,1985-12-19,F,Canada,British Columbia,Investment,4,No,Website
+DEMO0594,Individual,Demo594,Buyer,1983-12-20,M,France,Ile-de-France,Home,4,No,Website
+DEMO0595,Individual,Demo595,Buyer,1979-12-20,M,Germany,Bavaria,Home,5,No,Agency
+DEMO0596,Individual,Demo596,Buyer,1976-12-19,M,Canada,Ontario,Home,3,No,Agency
+DEMO0597,Individual,Demo597,Buyer,1972-12-19,M,USA,Texas,Home,2,Yes,Agency
+DEMO0598,Individual,Demo598,Buyer,1995-12-20,F,UK,Scotland,Investment,5,No,Agency
+DEMO0599,Individual,Demo599,Buyer,1980-12-19,M,USA,Florida,Home,5,Yes,Website
+DEMO0600,Individual,Demo600,Buyer,1965-12-19,F,USA,Nevada,Investment,2,No,Agency

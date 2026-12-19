@@ -1,0 +1,601 @@
+client_id,client_type,first_name,last_name,date_of_birth,gender,country,region,acquisition_purpose,satisfaction_score,loan_applied,referral_channel,age,property_count,total_property_value,average_sale_price,average_floor_area,cluster
+DEMO0001,Individual,Demo1,Buyer,1971-12-20,M,Canada,British Columbia,Investment,5,No,Website,55.0,1.0,479626.5,479626.5,1515.34,1
+DEMO0002,Company,Demo2,Buyer,1996-12-19,F,Canada,British Columbia,Home,3,No,Agency,30.0,1.0,190811.54,190811.54,644.01,0
+DEMO0003,Individual,Demo3,Buyer,1979-12-20,Other,Germany,Berlin,Home,4,No,Website,47.0,1.0,297455.31,297455.31,1095.87,0
+DEMO0004,Individual,Demo4,Buyer,1980-12-19,M,Australia,New South Wales,Home,3,No,Agency,46.0,3.0,1108843.65,369614.55,1124.3533333333335,1
+DEMO0005,Individual,Demo5,Buyer,1984-12-19,M,USA,California,Home,3,No,Client,42.0,,,,,0
+DEMO0006,Individual,Demo6,Buyer,1964-12-19,F,Germany,Bavaria,Home,5,No,Agency,62.0,4.0,1164362.95,291090.7375,990.9875,1
+DEMO0007,Individual,Demo7,Buyer,1980-12-19,M,Germany,Berlin,Investment,2,No,Website,46.0,,,,,0
+DEMO0008,Individual,Demo8,Buyer,1994-12-19,F,France,Provence,Investment,3,Yes,Website,32.0,2.0,1077920.81,538960.405,1521.9499999999998,1
+DEMO0009,Individual,Demo9,Buyer,1982-12-19,F,USA,Florida,Investment,4,Yes,Agency,44.0,1.0,290870.69,290870.69,1022.1,0
+DEMO0010,Individual,Demo10,Buyer,1992-12-19,F,Australia,Victoria,Investment,4,No,Website,34.0,2.0,733468.75,366734.375,1082.975,1
+DEMO0011,Individual,Demo11,Buyer,1986-12-19,F,USA,Texas,Home,2,No,Client,40.0,,,,,0
+DEMO0012,Individual,Demo12,Buyer,1968-12-19,M,France,Provence,Investment,4,No,Agency,58.0,2.0,1022030.09,511015.045,1380.425,1
+DEMO0013,Individual,Demo13,Buyer,1972-12-19,F,Germany,Bavaria,Investment,4,Yes,Client,54.0,2.0,808253.75,404126.875,1217.85,1
+DEMO0014,Individual,Demo14,Buyer,1962-12-19,Other,UK,England,Investment,4,No,Agency,64.0,2.0,566500.81,283250.405,1079.065,0
+DEMO0015,Individual,Demo15,Buyer,1992-12-19,M,Germany,Berlin,Home,5,Yes,Client,34.0,1.0,242232.67,242232.67,831.41,0
+DEMO0016,Individual,Demo16,Buyer,1980-12-19,F,USA,Colorado,Investment,3,Yes,Website,46.0,1.0,305978.87,305978.87,1098.5,0
+DEMO0017,Individual,Demo17,Buyer,1963-12-20,F,Canada,Ontario,Home,4,Yes,Agency,63.0,2.0,1084907.29,542453.645,1565.745,1
+DEMO0018,Individual,Demo18,Buyer,1990-12-19,M,USA,Colorado,Home,3,Yes,Website,36.0,2.0,483987.52,241993.76,893.595,0
+DEMO0019,Individual,Demo19,Buyer,1978-12-19,F,Canada,Ontario,Home,4,No,Website,48.0,2.0,485152.33,242576.165,830.345,0
+DEMO0020,Individual,Demo20,Buyer,1984-12-19,F,USA,Colorado,Home,3,No,Website,42.0,,,,,0
+DEMO0021,Individual,Demo21,Buyer,1969-12-19,F,Germany,Bavaria,Home,2,No,Website,57.0,2.0,838477.5700000001,419238.78500000003,1183.205,1
+DEMO0022,Individual,Demo22,Buyer,1979-12-20,F,USA,Nevada,Home,4,No,Client,47.0,3.0,565483.9299999999,188494.6433333333,716.2033333333334,0
+DEMO0023,Individual,Demo23,Buyer,1968-12-19,F,Germany,Bavaria,Investment,3,No,Agency,58.0,,,,,0
+DEMO0024,Individual,Demo24,Buyer,1973-12-19,F,Australia,New South Wales,Home,4,No,Website,53.0,2.0,729051.2,364525.6,1243.695,1
+DEMO0025,Individual,Demo25,Buyer,1971-12-20,M,UK,Scotland,Investment,2,Yes,Agency,55.0,,,,,0
+DEMO0026,Individual,Demo26,Buyer,1986-12-19,M,Canada,British Columbia,Home,3,Yes,Website,40.0,1.0,212278.43,212278.43,779.76,0
+DEMO0027,Individual,Demo27,Buyer,1975-12-20,F,Canada,Ontario,Home,5,No,Client,51.0,1.0,293556.29,293556.29,898.67,0
+DEMO0028,Individual,Demo28,Buyer,1998-12-19,F,France,Ile-de-France,Home,4,Yes,Agency,28.0,1.0,247517.48,247517.48,1036.49,0
+DEMO0029,Individual,Demo29,Buyer,1980-12-19,M,Germany,Bavaria,Home,2,No,Agency,46.0,3.0,803584.54,267861.51333333337,848.5,0
+DEMO0030,Company,Demo30,Buyer,1962-12-19,F,UK,Scotland,Investment,4,No,Agency,64.0,1.0,411391.66,411391.66,1316.7,1
+DEMO0031,Individual,Demo31,Buyer,1972-12-19,F,USA,California,Investment,5,Yes,Agency,54.0,3.0,738209.7999999999,246069.93333333332,680.1366666666667,0
+DEMO0032,Individual,Demo32,Buyer,1969-12-19,F,USA,Texas,Home,5,No,Website,57.0,2.0,560981.62,280490.81,1001.375,0
+DEMO0033,Individual,Demo33,Buyer,1988-12-19,M,Canada,British Columbia,Home,5,No,Agency,38.0,2.0,436191.75,218095.875,782.49,0
+DEMO0034,Individual,Demo34,Buyer,1995-12-20,M,USA,Nevada,Investment,5,Yes,Website,31.0,2.0,352062.58,176031.29,759.625,0
+DEMO0035,Individual,Demo35,Buyer,1957-12-19,M,Australia,Victoria,Investment,3,No,Agency,69.0,1.0,386506.58,386506.58,1103.15,1
+DEMO0036,Individual,Demo36,Buyer,1992-12-19,F,USA,California,Home,4,Yes,Website,34.0,1.0,140647.5,140647.5,639.14,0
+DEMO0037,Individual,Demo37,Buyer,2004-12-19,M,USA,Texas,Investment,4,Yes,Client,22.0,,,,,0
+DEMO0038,Individual,Demo38,Buyer,1988-12-19,F,UK,England,Investment,2,No,Website,38.0,,,,,0
+DEMO0039,Individual,Demo39,Buyer,2004-12-19,M,Australia,New South Wales,Home,4,Yes,Client,22.0,1.0,304628.99,304628.99,1142.5,0
+DEMO0040,Individual,Demo40,Buyer,1986-12-19,F,Australia,New South Wales,Investment,5,Yes,Agency,40.0,5.0,2250372.57,450074.51399999997,1326.308,1
+DEMO0041,Individual,Demo41,Buyer,1996-12-19,F,USA,Colorado,Home,5,Yes,Client,30.0,2.0,770824.6499999999,385412.32499999995,1363.8600000000001,1
+DEMO0042,Individual,Demo42,Buyer,1962-12-19,M,Canada,British Columbia,Home,5,No,Website,64.0,3.0,890476.99,296825.66333333333,983.5333333333333,1
+DEMO0043,Individual,Demo43,Buyer,1977-12-19,F,Australia,New South Wales,Home,2,Yes,Website,49.0,1.0,349891.25,349891.25,1224.99,0
+DEMO0044,Individual,Demo44,Buyer,1980-12-19,M,USA,California,Investment,2,No,Website,46.0,1.0,132639.45,132639.45,481.64,0
+DEMO0045,Individual,Demo45,Buyer,1972-12-19,M,USA,Texas,Investment,3,No,Agency,54.0,3.0,718612.91,239537.6366666667,859.9066666666668,0
+DEMO0046,Individual,Demo46,Buyer,1965-12-19,M,Canada,British Columbia,Home,4,No,Website,61.0,2.0,657906.9,328953.45,1141.455,1
+DEMO0047,Individual,Demo47,Buyer,1989-12-19,F,UK,Scotland,Home,2,Yes,Agency,37.0,1.0,305512.36,305512.36,948.66,0
+DEMO0048,Individual,Demo48,Buyer,1992-12-19,M,USA,Colorado,Home,3,No,Website,34.0,1.0,255519.86,255519.86,1044.12,0
+DEMO0049,Individual,Demo49,Buyer,1986-12-19,M,USA,Colorado,Home,5,No,Agency,40.0,2.0,717463.9,358731.95,943.785,0
+DEMO0050,Individual,Demo50,Buyer,1987-12-20,Other,Germany,Berlin,Home,2,No,Website,39.0,3.0,547924.25,182641.41666666666,753.9499999999999,0
+DEMO0051,Individual,Demo51,Buyer,1988-12-19,M,USA,Texas,Home,3,No,Website,38.0,,,,,0
+DEMO0052,Individual,Demo52,Buyer,1992-12-19,F,Canada,British Columbia,Home,3,Yes,Website,34.0,1.0,194473.52,194473.52,726.57,0
+DEMO0053,Individual,Demo53,Buyer,1968-12-19,Other,Germany,Berlin,Investment,5,No,Agency,58.0,,,,,0
+DEMO0054,Individual,Demo54,Buyer,1960-12-19,M,Germany,Bavaria,Investment,3,No,Agency,66.0,1.0,401743.77,401743.77,1475.7,1
+DEMO0055,Individual,Demo55,Buyer,1966-12-19,F,Canada,British Columbia,Investment,5,No,Website,60.0,2.0,824396.8400000001,412198.42000000004,1445.52,1
+DEMO0056,Individual,Demo56,Buyer,1978-12-19,F,USA,Texas,Investment,4,Yes,Agency,48.0,2.0,1037844.07,518922.035,1499.4099999999999,1
+DEMO0057,Individual,Demo57,Buyer,1985-12-19,F,France,Provence,Home,2,Yes,Agency,41.0,2.0,798249.03,399124.515,1274.495,1
+DEMO0058,Individual,Demo58,Buyer,1968-12-19,F,Australia,Victoria,Investment,2,No,Agency,58.0,3.0,1502713.83,500904.61000000004,1357.7299999999998,1
+DEMO0059,Individual,Demo59,Buyer,1987-12-20,M,USA,Nevada,Home,5,Yes,Agency,39.0,,,,,0
+DEMO0060,Individual,Demo60,Buyer,1982-12-19,M,USA,California,Home,5,Yes,Website,44.0,1.0,200906.42,200906.42,790.44,0
+DEMO0061,Individual,Demo61,Buyer,1969-12-19,M,USA,Florida,Investment,5,No,Agency,57.0,2.0,859103.98,429551.99,1302.72,1
+DEMO0062,Individual,Demo62,Buyer,1960-12-19,M,Canada,British Columbia,Investment,3,Yes,Website,66.0,2.0,914220.48,457110.24,1362.585,1
+DEMO0063,Individual,Demo63,Buyer,1963-12-20,M,USA,Nevada,Home,5,Yes,Agency,63.0,,,,,0
+DEMO0064,Individual,Demo64,Buyer,1986-12-19,F,USA,Nevada,Investment,5,No,Website,40.0,1.0,425615.05,425615.05,1206.74,1
+DEMO0065,Individual,Demo65,Buyer,1960-12-19,F,Germany,Berlin,Home,5,Yes,Client,66.0,2.0,645401.5,322700.75,1073.665,1
+DEMO0066,Individual,Demo66,Buyer,1990-12-19,M,Germany,Bavaria,Home,2,No,Agency,36.0,2.0,846016.52,423008.26,1195.49,1
+DEMO0067,Company,Demo67,Buyer,1962-12-19,F,Germany,Bavaria,Home,5,No,Website,64.0,,,,,0
+DEMO0068,Individual,Demo68,Buyer,1984-12-19,M,USA,Texas,Home,2,No,Website,42.0,1.0,140077.38,140077.38,536.21,0
+DEMO0069,Individual,Demo69,Buyer,1991-12-20,M,USA,Texas,Home,4,No,Website,35.0,2.0,415968.16000000003,207984.08000000002,807.075,0
+DEMO0070,Individual,Demo70,Buyer,1997-12-19,M,USA,Texas,Home,4,Yes,Website,29.0,,,,,0
+DEMO0071,Individual,Demo71,Buyer,1989-12-19,M,UK,Scotland,Home,5,No,Agency,37.0,1.0,237285.11,237285.11,957.6,0
+DEMO0072,Individual,Demo72,Buyer,1977-12-19,M,USA,Florida,Home,3,No,Website,49.0,1.0,146490.42,146490.42,649.41,0
+DEMO0073,Individual,Demo73,Buyer,1970-12-19,F,UK,England,Investment,3,Yes,Website,56.0,,,,,0
+DEMO0074,Individual,Demo74,Buyer,1980-12-19,F,Germany,Bavaria,Home,3,No,Client,46.0,,,,,0
+DEMO0075,Individual,Demo75,Buyer,2001-12-19,M,Australia,Victoria,Home,5,No,Agency,25.0,,,,,0
+DEMO0076,Individual,Demo76,Buyer,1972-12-19,M,UK,England,Home,5,Yes,Website,54.0,1.0,202734.15,202734.15,720.56,0
+DEMO0077,Individual,Demo77,Buyer,2003-12-20,M,USA,Texas,Home,5,Yes,Website,23.0,2.0,255306.93,127653.465,516.2049999999999,0
+DEMO0078,Individual,Demo78,Buyer,1968-12-19,M,Canada,British Columbia,Home,4,Yes,Website,58.0,5.0,2130930.12,426186.02400000003,1227.5,1
+DEMO0079,Individual,Demo79,Buyer,1964-12-19,M,France,Ile-de-France,Investment,3,Yes,Website,62.0,,,,,0
+DEMO0080,Individual,Demo80,Buyer,1985-12-19,F,Germany,Bavaria,Home,2,No,Client,41.0,2.0,524677.13,262338.565,875.4449999999999,0
+DEMO0081,Individual,Demo81,Buyer,1983-12-20,F,UK,England,Investment,3,Yes,Client,43.0,,,,,0
+DEMO0082,Individual,Demo82,Buyer,2001-12-19,M,France,Provence,Home,2,No,Agency,25.0,,,,,0
+DEMO0083,Individual,Demo83,Buyer,1959-12-20,M,France,Provence,Home,4,No,Agency,67.0,,,,,0
+DEMO0084,Company,Demo84,Buyer,1999-12-20,F,Germany,Berlin,Home,2,Yes,Website,27.0,1.0,195238.64,195238.64,934.72,0
+DEMO0085,Individual,Demo85,Buyer,1983-12-20,M,UK,England,Home,2,Yes,Website,43.0,,,,,0
+DEMO0086,Individual,Demo86,Buyer,1988-12-19,F,USA,Florida,Investment,3,No,Website,38.0,2.0,518941.6,259470.8,875.47,0
+DEMO0087,Individual,Demo87,Buyer,1971-12-20,F,Canada,Ontario,Investment,3,No,Website,55.0,1.0,345133.98,345133.98,1022.77,0
+DEMO0088,Individual,Demo88,Buyer,1974-12-19,F,USA,Florida,Home,4,No,Agency,52.0,1.0,466021.72,466021.72,1418.32,1
+DEMO0089,Individual,Demo89,Buyer,1983-12-20,M,France,Ile-de-France,Home,4,No,Agency,43.0,2.0,472025.11,236012.555,939.425,0
+DEMO0090,Individual,Demo90,Buyer,1958-12-19,M,USA,Nevada,Investment,2,Yes,Website,68.0,1.0,471149.93,471149.93,1644.75,1
+DEMO0091,Individual,Demo91,Buyer,1986-12-19,M,USA,Florida,Home,2,No,Website,40.0,,,,,0
+DEMO0092,Company,Demo92,Buyer,1996-12-19,M,USA,Florida,Investment,5,No,Website,30.0,1.0,392543.93,392543.93,1216.32,0
+DEMO0093,Individual,Demo93,Buyer,2004-12-19,Other,UK,Scotland,Investment,5,Yes,Agency,22.0,1.0,232287.79,232287.79,864.58,0
+DEMO0094,Individual,Demo94,Buyer,1992-12-19,F,USA,Colorado,Home,3,No,Website,34.0,3.0,701779.85,233926.61666666667,1030.6000000000001,0
+DEMO0095,Individual,Demo95,Buyer,1985-12-19,M,France,Ile-de-France,Home,2,No,Website,41.0,1.0,327419.99,327419.99,1382.64,0
+DEMO0096,Individual,Demo96,Buyer,1965-12-19,F,Germany,Bavaria,Investment,2,Yes,Website,61.0,,,,,0
+DEMO0097,Individual,Demo97,Buyer,1986-12-19,M,USA,Florida,Investment,5,No,Client,40.0,1.0,167167.74,167167.74,826.18,0
+DEMO0098,Company,Demo98,Buyer,1985-12-19,M,UK,England,Home,3,Yes,Website,41.0,2.0,384477.07999999996,192238.53999999998,881.8050000000001,0
+DEMO0099,Individual,Demo99,Buyer,1989-12-19,F,Canada,British Columbia,Home,3,No,Website,37.0,1.0,248658.56,248658.56,975.28,0
+DEMO0100,Individual,Demo100,Buyer,1969-12-19,F,France,Provence,Investment,3,No,Website,57.0,3.0,1091417.04,363805.68,1243.9066666666668,1
+DEMO0101,Individual,Demo101,Buyer,1969-12-19,M,Australia,New South Wales,Home,3,No,Agency,57.0,2.0,692359.1499999999,346179.57499999995,1228.1399999999999,1
+DEMO0102,Individual,Demo102,Buyer,1970-12-19,M,France,Ile-de-France,Investment,5,Yes,Agency,56.0,2.0,705282.04,352641.02,1076.345,1
+DEMO0103,Individual,Demo103,Buyer,1977-12-19,F,France,Ile-de-France,Home,5,Yes,Website,49.0,1.0,178689.01,178689.01,627.21,0
+DEMO0104,Individual,Demo104,Buyer,1963-12-20,F,USA,Nevada,Home,3,No,Website,63.0,3.0,935118.3500000001,311706.1166666667,977.7733333333332,1
+DEMO0105,Company,Demo105,Buyer,1968-12-19,F,USA,Texas,Investment,5,No,Website,58.0,,,,,0
+DEMO0106,Individual,Demo106,Buyer,1980-12-19,M,USA,Colorado,Investment,2,No,Website,46.0,2.0,856581.5,428290.75,1209.0,1
+DEMO0107,Individual,Demo107,Buyer,2003-12-20,F,Germany,Berlin,Investment,4,Yes,Website,23.0,,,,,0
+DEMO0108,Individual,Demo108,Buyer,1990-12-19,M,Australia,Victoria,Home,3,Yes,Agency,36.0,2.0,599265.99,299632.995,990.4300000000001,0
+DEMO0109,Individual,Demo109,Buyer,1983-12-20,F,USA,Colorado,Home,2,No,Website,43.0,,,,,0
+DEMO0110,Individual,Demo110,Buyer,1969-12-19,F,Canada,Ontario,Investment,4,No,Website,57.0,2.0,614837.87,307418.935,1125.435,1
+DEMO0111,Individual,Demo111,Buyer,1976-12-19,M,Canada,Ontario,Home,2,No,Website,50.0,,,,,0
+DEMO0112,Individual,Demo112,Buyer,1989-12-19,M,USA,Colorado,Investment,5,Yes,Agency,37.0,1.0,404337.64,404337.64,1083.51,0
+DEMO0113,Individual,Demo113,Buyer,1980-12-19,M,USA,Florida,Investment,4,Yes,Agency,46.0,2.0,505445.98,252722.99,1027.435,0
+DEMO0114,Individual,Demo114,Buyer,1989-12-19,M,Germany,Bavaria,Investment,3,Yes,Agency,37.0,,,,,0
+DEMO0115,Individual,Demo115,Buyer,1970-12-19,F,France,Provence,Investment,3,Yes,Agency,56.0,1.0,263535.37,263535.37,1025.86,0
+DEMO0116,Individual,Demo116,Buyer,1959-12-20,F,France,Provence,Home,5,No,Website,67.0,1.0,365412.71,365412.71,1065.13,0
+DEMO0117,Individual,Demo117,Buyer,1981-12-19,M,UK,England,Investment,2,Yes,Agency,45.0,,,,,0
+DEMO0118,Individual,Demo118,Buyer,1980-12-19,F,France,Ile-de-France,Home,3,No,Website,46.0,2.0,1077175.52,538587.76,1677.405,1
+DEMO0119,Individual,Demo119,Buyer,1971-12-20,F,USA,Colorado,Home,5,Yes,Website,55.0,1.0,164999.94,164999.94,595.84,0
+DEMO0120,Individual,Demo120,Buyer,1982-12-19,Other,USA,Florida,Investment,5,No,Agency,44.0,2.0,705875.52,352937.76,1032.905,0
+DEMO0121,Individual,Demo121,Buyer,1979-12-20,F,France,Provence,Investment,5,Yes,Website,47.0,3.0,1292592.6,430864.2,1248.3966666666668,1
+DEMO0122,Individual,Demo122,Buyer,1965-12-19,M,UK,England,Investment,4,Yes,Agency,61.0,,,,,0
+DEMO0123,Individual,Demo123,Buyer,1991-12-20,M,Australia,Victoria,Home,5,Yes,Client,35.0,2.0,489771.06,244885.53,858.3,0
+DEMO0124,Individual,Demo124,Buyer,1984-12-19,M,USA,Colorado,Home,4,Yes,Website,42.0,1.0,208392.61,208392.61,787.46,0
+DEMO0125,Individual,Demo125,Buyer,1995-12-20,M,Germany,Bavaria,Home,4,No,Website,31.0,1.0,264657.22,264657.22,991.99,0
+DEMO0126,Individual,Demo126,Buyer,1984-12-19,F,Germany,Berlin,Investment,5,No,Website,42.0,2.0,592723.75,296361.875,830.1500000000001,0
+DEMO0127,Individual,Demo127,Buyer,1985-12-19,F,USA,Nevada,Home,5,No,Agency,41.0,1.0,238229.21,238229.21,1060.61,0
+DEMO0128,Individual,Demo128,Buyer,1978-12-19,F,Australia,Victoria,Home,2,No,Agency,48.0,1.0,268708.69,268708.69,1147.07,0
+DEMO0129,Individual,Demo129,Buyer,1997-12-19,M,USA,Texas,Home,2,Yes,Agency,29.0,,,,,0
+DEMO0130,Individual,Demo130,Buyer,1971-12-20,M,Australia,New South Wales,Investment,3,Yes,Website,55.0,1.0,369620.86,369620.86,947.52,0
+DEMO0131,Individual,Demo131,Buyer,1991-12-20,M,USA,California,Home,2,Yes,Agency,35.0,,,,,0
+DEMO0132,Individual,Demo132,Buyer,1966-12-19,F,UK,Scotland,Home,3,No,Agency,60.0,2.0,675208.14,337604.07,1042.205,1
+DEMO0133,Individual,Demo133,Buyer,1969-12-19,M,UK,England,Investment,2,No,Client,57.0,3.0,1253125.15,417708.3833333333,1229.8233333333335,1
+DEMO0134,Individual,Demo134,Buyer,1985-12-19,M,Germany,Bavaria,Investment,2,Yes,Website,41.0,1.0,145829.76,145829.76,744.92,0
+DEMO0135,Individual,Demo135,Buyer,1992-12-19,M,France,Ile-de-France,Investment,5,No,Agency,34.0,1.0,408370.71,408370.71,1286.36,1
+DEMO0136,Individual,Demo136,Buyer,1983-12-20,M,Canada,British Columbia,Home,3,Yes,Website,43.0,1.0,200830.32,200830.32,953.48,0
+DEMO0137,Individual,Demo137,Buyer,1955-12-20,F,France,Provence,Investment,5,No,Agency,71.0,,,,,0
+DEMO0138,Individual,Demo138,Buyer,1973-12-19,F,Australia,New South Wales,Investment,4,No,Client,53.0,1.0,471331.38,471331.38,1185.94,1
+DEMO0139,Individual,Demo139,Buyer,1974-12-19,Other,USA,Florida,Investment,3,No,Client,52.0,1.0,458826.79,458826.79,1270.01,1
+DEMO0140,Individual,Demo140,Buyer,2003-12-20,F,USA,Texas,Home,5,No,Website,23.0,1.0,222127.24,222127.24,710.89,0
+DEMO0141,Individual,Demo141,Buyer,1962-12-19,F,Germany,Bavaria,Home,4,No,Website,64.0,,,,,0
+DEMO0142,Individual,Demo142,Buyer,1990-12-19,F,Australia,Victoria,Investment,2,No,Agency,36.0,,,,,0
+DEMO0143,Individual,Demo143,Buyer,1979-12-20,M,France,Provence,Home,3,No,Agency,47.0,1.0,239264.93,239264.93,868.88,0
+DEMO0144,Individual,Demo144,Buyer,1979-12-20,M,Canada,Ontario,Investment,3,Yes,Website,47.0,2.0,934097.87,467048.935,1296.115,1
+DEMO0145,Individual,Demo145,Buyer,1985-12-19,F,Canada,Ontario,Investment,2,No,Website,41.0,1.0,520094.09,520094.09,1423.52,1
+DEMO0146,Individual,Demo146,Buyer,1994-12-19,M,USA,California,Investment,2,Yes,Agency,32.0,2.0,490548.8,245274.4,839.95,0
+DEMO0147,Individual,Demo147,Buyer,1989-12-19,F,Germany,Bavaria,Home,4,Yes,Website,37.0,1.0,268790.29,268790.29,945.14,0
+DEMO0148,Individual,Demo148,Buyer,1983-12-20,M,Canada,Ontario,Investment,2,Yes,Website,43.0,,,,,0
+DEMO0149,Individual,Demo149,Buyer,1994-12-19,M,Canada,British Columbia,Home,5,Yes,Client,32.0,,,,,0
+DEMO0150,Individual,Demo150,Buyer,1979-12-20,M,USA,Colorado,Home,4,No,Website,47.0,2.0,554117.33,277058.665,939.635,0
+DEMO0151,Individual,Demo151,Buyer,1971-12-20,F,Germany,Berlin,Home,5,No,Website,55.0,4.0,1201898.46,300474.615,996.5124999999999,1
+DEMO0152,Individual,Demo152,Buyer,1969-12-19,M,UK,Scotland,Investment,5,No,Client,57.0,,,,,0
+DEMO0153,Individual,Demo153,Buyer,1999-12-20,M,USA,Colorado,Home,4,Yes,Client,27.0,1.0,159178.95,159178.95,593.19,0
+DEMO0154,Individual,Demo154,Buyer,1963-12-20,F,Canada,British Columbia,Investment,3,Yes,Website,63.0,,,,,0
+DEMO0155,Individual,Demo155,Buyer,2004-12-19,M,USA,Texas,Home,5,Yes,Website,22.0,2.0,583123.8999999999,291561.94999999995,1038.53,0
+DEMO0156,Individual,Demo156,Buyer,1978-12-19,M,Germany,Bavaria,Investment,3,No,Agency,48.0,2.0,830845.94,415422.97,1224.045,1
+DEMO0157,Individual,Demo157,Buyer,2004-12-19,F,Canada,Ontario,Home,5,Yes,Agency,22.0,1.0,185918.14,185918.14,711.8,0
+DEMO0158,Individual,Demo158,Buyer,1970-12-19,F,Australia,New South Wales,Investment,5,No,Agency,56.0,1.0,435185.7,435185.7,1202.56,1
+DEMO0159,Individual,Demo159,Buyer,1966-12-19,M,France,Ile-de-France,Investment,3,No,Website,60.0,2.0,678304.39,339152.195,1105.05,1
+DEMO0160,Individual,Demo160,Buyer,1969-12-19,M,UK,Scotland,Investment,4,No,Website,57.0,1.0,520444.1,520444.1,1589.28,1
+DEMO0161,Individual,Demo161,Buyer,1981-12-19,M,USA,Florida,Investment,2,Yes,Agency,45.0,2.0,415176.47,207588.235,829.6700000000001,0
+DEMO0162,Individual,Demo162,Buyer,1971-12-20,F,USA,Colorado,Investment,3,No,Agency,55.0,1.0,160855.97,160855.97,606.74,0
+DEMO0163,Individual,Demo163,Buyer,1985-12-19,F,USA,California,Home,5,Yes,Agency,41.0,1.0,245453.99,245453.99,795.94,0
+DEMO0164,Individual,Demo164,Buyer,1990-12-19,F,France,Ile-de-France,Investment,2,Yes,Agency,36.0,1.0,179764.48,179764.48,670.91,0
+DEMO0165,Individual,Demo165,Buyer,1985-12-19,F,Germany,Bavaria,Investment,4,No,Website,41.0,1.0,476649.42,476649.42,1301.68,1
+DEMO0166,Individual,Demo166,Buyer,1993-12-19,M,USA,California,Home,3,Yes,Agency,33.0,2.0,365463.24,182731.62,667.9399999999999,0
+DEMO0167,Individual,Demo167,Buyer,1957-12-19,F,France,Ile-de-France,Investment,5,No,Website,69.0,1.0,266012.89,266012.89,886.68,0
+DEMO0168,Individual,Demo168,Buyer,1969-12-19,M,Canada,Ontario,Investment,4,No,Website,57.0,1.0,259173.99,259173.99,1078.92,0
+DEMO0169,Individual,Demo169,Buyer,1988-12-19,Other,France,Provence,Home,5,No,Agency,38.0,1.0,257836.78,257836.78,806.35,0
+DEMO0170,Individual,Demo170,Buyer,1956-12-19,F,USA,California,Investment,5,No,Agency,70.0,,,,,0
+DEMO0171,Individual,Demo171,Buyer,2004-12-19,M,USA,Nevada,Home,4,Yes,Agency,22.0,2.0,365742.95,182871.475,763.925,0
+DEMO0172,Individual,Demo172,Buyer,1992-12-19,F,UK,Scotland,Investment,2,No,Client,34.0,1.0,503973.11,503973.11,1569.6,1
+DEMO0173,Individual,Demo173,Buyer,1995-12-20,M,USA,California,Home,5,No,Client,31.0,,,,,0
+DEMO0174,Individual,Demo174,Buyer,1972-12-19,M,USA,Florida,Home,3,Yes,Website,54.0,,,,,0
+DEMO0175,Individual,Demo175,Buyer,1987-12-20,M,USA,California,Investment,5,Yes,Website,39.0,,,,,0
+DEMO0176,Individual,Demo176,Buyer,1991-12-20,F,France,Provence,Home,3,No,Website,35.0,,,,,0
+DEMO0177,Individual,Demo177,Buyer,1991-12-20,F,USA,Nevada,Home,3,Yes,Agency,35.0,3.0,725759.47,241919.82333333333,1049.1266666666668,0
+DEMO0178,Individual,Demo178,Buyer,1953-12-19,F,USA,Florida,Investment,3,No,Agency,73.0,2.0,752748.0,376374.0,1121.65,1
+DEMO0179,Individual,Demo179,Buyer,1964-12-19,M,Canada,Ontario,Home,3,No,Client,62.0,1.0,280085.59,280085.59,1058.61,0
+DEMO0180,Individual,Demo180,Buyer,1974-12-19,M,USA,Colorado,Investment,4,No,Client,52.0,3.0,1268878.77,422959.59,1243.5200000000002,1
+DEMO0181,Company,Demo181,Buyer,1962-12-19,F,USA,Texas,Home,4,No,Website,64.0,2.0,728991.21,364495.605,1428.785,1
+DEMO0182,Individual,Demo182,Buyer,1976-12-19,F,France,Provence,Investment,3,No,Client,50.0,,,,,0
+DEMO0183,Individual,Demo183,Buyer,1981-12-19,Other,UK,Scotland,Investment,4,No,Website,45.0,1.0,380272.6,380272.6,1174.77,0
+DEMO0184,Individual,Demo184,Buyer,2002-12-19,M,USA,Nevada,Home,5,No,Client,24.0,,,,,0
+DEMO0185,Individual,Demo185,Buyer,1978-12-19,F,USA,Nevada,Investment,3,Yes,Agency,48.0,2.0,918746.6399999999,459373.31999999995,1289.005,1
+DEMO0186,Individual,Demo186,Buyer,1968-12-19,M,UK,Scotland,Investment,3,No,Agency,58.0,1.0,342711.98,342711.98,1119.66,0
+DEMO0187,Individual,Demo187,Buyer,1999-12-20,F,USA,California,Home,5,Yes,Agency,27.0,3.0,590740.28,196913.42666666667,717.4333333333334,0
+DEMO0188,Individual,Demo188,Buyer,1993-12-19,Other,USA,Texas,Home,5,No,Website,33.0,2.0,394479.56,197239.78,813.72,0
+DEMO0189,Individual,Demo189,Buyer,1978-12-19,M,USA,California,Home,4,No,Website,48.0,,,,,0
+DEMO0190,Individual,Demo190,Buyer,2004-12-19,F,USA,Colorado,Home,2,Yes,Website,22.0,,,,,0
+DEMO0191,Individual,Demo191,Buyer,1973-12-19,M,UK,Scotland,Home,4,Yes,Client,53.0,1.0,273722.06,273722.06,937.08,0
+DEMO0192,Individual,Demo192,Buyer,1993-12-19,M,France,Ile-de-France,Home,4,No,Client,33.0,1.0,247480.06,247480.06,924.6,0
+DEMO0193,Individual,Demo193,Buyer,1981-12-19,Other,USA,California,Home,5,No,Agency,45.0,2.0,449426.45,224713.225,692.155,0
+DEMO0194,Individual,Demo194,Buyer,1959-12-20,M,USA,Texas,Investment,4,No,Website,67.0,2.0,762431.49,381215.745,1203.225,1
+DEMO0195,Individual,Demo195,Buyer,1984-12-19,F,USA,Colorado,Home,3,Yes,Client,42.0,,,,,0
+DEMO0196,Individual,Demo196,Buyer,1982-12-19,F,USA,Colorado,Home,5,Yes,Agency,44.0,,,,,0
+DEMO0197,Individual,Demo197,Buyer,1980-12-19,M,USA,Nevada,Investment,3,No,Agency,46.0,,,,,0
+DEMO0198,Individual,Demo198,Buyer,1968-12-19,M,Australia,Victoria,Investment,5,Yes,Website,58.0,2.0,800243.66,400121.83,1238.19,1
+DEMO0199,Individual,Demo199,Buyer,1985-12-19,M,France,Provence,Home,2,Yes,Website,41.0,,,,,0
+DEMO0200,Individual,Demo200,Buyer,1982-12-19,F,USA,Texas,Home,3,No,Website,44.0,1.0,226913.01,226913.01,858.34,0
+DEMO0201,Company,Demo201,Buyer,1982-12-19,F,Canada,Ontario,Home,4,Yes,Client,44.0,,,,,0
+DEMO0202,Individual,Demo202,Buyer,1956-12-19,F,Canada,British Columbia,Home,5,No,Website,70.0,,,,,0
+DEMO0203,Individual,Demo203,Buyer,1987-12-20,F,Canada,British Columbia,Investment,3,Yes,Website,39.0,,,,,0
+DEMO0204,Individual,Demo204,Buyer,1986-12-19,M,UK,England,Home,3,No,Website,40.0,3.0,691013.34,230337.78,860.5733333333334,0
+DEMO0205,Individual,Demo205,Buyer,1984-12-19,F,USA,Colorado,Home,3,Yes,Website,42.0,,,,,0
+DEMO0206,Individual,Demo206,Buyer,1988-12-19,M,USA,Nevada,Home,3,Yes,Website,38.0,,,,,0
+DEMO0207,Individual,Demo207,Buyer,1991-12-20,F,UK,England,Investment,5,No,Agency,35.0,2.0,493065.25,246532.625,908.485,0
+DEMO0208,Individual,Demo208,Buyer,1957-12-19,M,Australia,Victoria,Investment,3,Yes,Agency,69.0,3.0,1356175.01,452058.33666666667,1562.7699999999998,1
+DEMO0209,Individual,Demo209,Buyer,1995-12-20,F,France,Provence,Home,4,No,Agency,31.0,1.0,275698.08,275698.08,882.58,0
+DEMO0210,Individual,Demo210,Buyer,1972-12-19,M,USA,California,Investment,5,Yes,Website,54.0,,,,,0
+DEMO0211,Company,Demo211,Buyer,1975-12-20,M,USA,Florida,Home,5,Yes,Agency,51.0,,,,,0
+DEMO0212,Individual,Demo212,Buyer,1981-12-19,M,UK,Scotland,Investment,3,Yes,Client,45.0,1.0,396878.24,396878.24,1274.05,1
+DEMO0213,Individual,Demo213,Buyer,2004-12-19,F,Canada,Ontario,Home,3,Yes,Agency,22.0,,,,,0
+DEMO0214,Individual,Demo214,Buyer,1972-12-19,F,France,Provence,Home,5,Yes,Website,54.0,2.0,699453.21,349726.605,1131.42,1
+DEMO0215,Individual,Demo215,Buyer,1979-12-20,F,France,Provence,Home,3,Yes,Website,47.0,3.0,1225192.62,408397.54000000004,1123.21,1
+DEMO0216,Individual,Demo216,Buyer,1956-12-19,F,Australia,New South Wales,Investment,2,No,Agency,70.0,1.0,377881.13,377881.13,1293.46,1
+DEMO0217,Individual,Demo217,Buyer,1985-12-19,F,USA,Nevada,Investment,3,Yes,Website,41.0,1.0,228219.35,228219.35,1114.12,0
+DEMO0218,Individual,Demo218,Buyer,1992-12-19,M,USA,Florida,Home,4,Yes,Website,34.0,1.0,200959.95,200959.95,848.49,0
+DEMO0219,Individual,Demo219,Buyer,1973-12-19,M,USA,Colorado,Home,3,No,Website,53.0,2.0,604614.51,302307.255,958.5,0
+DEMO0220,Individual,Demo220,Buyer,1986-12-19,M,USA,Colorado,Investment,5,Yes,Agency,40.0,1.0,244629.99,244629.99,853.69,0
+DEMO0221,Individual,Demo221,Buyer,1985-12-19,F,Canada,British Columbia,Home,3,Yes,Website,41.0,,,,,0
+DEMO0222,Individual,Demo222,Buyer,1969-12-19,M,UK,Scotland,Investment,3,No,Agency,57.0,2.0,909785.24,454892.62,1234.705,1
+DEMO0223,Company,Demo223,Buyer,1975-12-20,F,USA,Florida,Home,2,No,Agency,51.0,,,,,0
+DEMO0224,Individual,Demo224,Buyer,1967-12-20,Other,USA,Colorado,Home,4,Yes,Website,59.0,1.0,253394.75,253394.75,885.55,0
+DEMO0225,Individual,Demo225,Buyer,1982-12-19,M,USA,Florida,Home,2,No,Agency,44.0,,,,,0
+DEMO0226,Individual,Demo226,Buyer,1963-12-20,Other,USA,Florida,Home,4,No,Website,63.0,,,,,0
+DEMO0227,Individual,Demo227,Buyer,1975-12-20,M,USA,Colorado,Home,3,Yes,Website,51.0,2.0,398742.06,199371.03,785.945,0
+DEMO0228,Individual,Demo228,Buyer,1959-12-20,M,USA,Nevada,Investment,5,No,Agency,67.0,3.0,1435546.71,478515.57,1374.4666666666665,1
+DEMO0229,Individual,Demo229,Buyer,1967-12-20,M,France,Ile-de-France,Investment,5,No,Agency,59.0,,,,,0
+DEMO0230,Individual,Demo230,Buyer,1989-12-19,M,UK,England,Investment,3,Yes,Website,37.0,2.0,291181.42000000004,145590.71000000002,726.66,0
+DEMO0231,Individual,Demo231,Buyer,1990-12-19,M,UK,England,Home,2,No,Agency,36.0,3.0,712531.54,237510.51333333334,906.71,0
+DEMO0232,Individual,Demo232,Buyer,1983-12-20,M,Germany,Berlin,Home,4,Yes,Client,43.0,,,,,0
+DEMO0233,Individual,Demo233,Buyer,1953-12-19,M,Germany,Bavaria,Home,3,No,Agency,73.0,2.0,793380.98,396690.49,1289.96,1
+DEMO0234,Individual,Demo234,Buyer,1998-12-19,F,UK,Scotland,Investment,3,No,Website,28.0,,,,,0
+DEMO0235,Individual,Demo235,Buyer,1970-12-19,F,USA,California,Investment,4,No,Agency,56.0,1.0,327003.69,327003.69,1068.81,0
+DEMO0236,Individual,Demo236,Buyer,1973-12-19,F,UK,Scotland,Home,5,No,Website,53.0,2.0,604641.78,302320.89,946.885,0
+DEMO0237,Individual,Demo237,Buyer,1969-12-19,M,Australia,Victoria,Investment,5,Yes,Website,57.0,2.0,805532.6699999999,402766.33499999996,1283.66,1
+DEMO0238,Individual,Demo238,Buyer,1966-12-19,M,Germany,Berlin,Investment,5,Yes,Agency,60.0,1.0,474399.36,474399.36,1306.34,1
+DEMO0239,Individual,Demo239,Buyer,1994-12-19,M,UK,Scotland,Home,3,Yes,Website,32.0,3.0,699145.71,233048.56999999998,863.3233333333334,0
+DEMO0240,Individual,Demo240,Buyer,1995-12-20,M,USA,Colorado,Home,4,Yes,Client,31.0,,,,,0
+DEMO0241,Individual,Demo241,Buyer,1961-12-19,M,USA,Colorado,Investment,5,No,Agency,65.0,5.0,1612130.0,322426.0,1142.954,1
+DEMO0242,Individual,Demo242,Buyer,1983-12-20,M,USA,California,Investment,5,No,Agency,43.0,3.0,1137129.28,379043.0933333333,1141.9366666666667,1
+DEMO0243,Individual,Demo243,Buyer,1989-12-19,F,USA,Florida,Investment,3,Yes,Agency,37.0,1.0,247671.91,247671.91,956.77,0
+DEMO0244,Individual,Demo244,Buyer,1996-12-19,F,Canada,Ontario,Investment,4,No,Website,30.0,2.0,788338.4199999999,394169.20999999996,1126.91,1
+DEMO0245,Individual,Demo245,Buyer,1965-12-19,F,USA,Colorado,Investment,4,No,Website,61.0,1.0,476269.98,476269.98,1372.42,1
+DEMO0246,Individual,Demo246,Buyer,1959-12-20,M,USA,Florida,Home,4,No,Agency,67.0,,,,,0
+DEMO0247,Individual,Demo247,Buyer,1957-12-19,M,Germany,Bavaria,Home,4,No,Website,69.0,2.0,852417.97,426208.985,1311.6,1
+DEMO0248,Individual,Demo248,Buyer,1992-12-19,F,USA,Texas,Home,2,Yes,Agency,34.0,,,,,0
+DEMO0249,Individual,Demo249,Buyer,1979-12-20,M,France,Provence,Investment,4,Yes,Client,47.0,3.0,697914.54,232638.18000000002,833.1933333333333,0
+DEMO0250,Individual,Demo250,Buyer,1981-12-19,M,USA,Colorado,Home,4,Yes,Website,45.0,,,,,0
+DEMO0251,Individual,Demo251,Buyer,1976-12-19,F,Germany,Bavaria,Investment,3,No,Website,50.0,1.0,415282.31,415282.31,1260.36,1
+DEMO0252,Individual,Demo252,Buyer,1954-12-19,F,USA,Texas,Investment,5,No,Client,72.0,1.0,288030.42,288030.42,998.16,0
+DEMO0253,Individual,Demo253,Buyer,1970-12-19,F,Canada,Ontario,Investment,3,Yes,Website,56.0,1.0,487425.95,487425.95,1386.52,1
+DEMO0254,Individual,Demo254,Buyer,1985-12-19,M,France,Provence,Home,4,Yes,Website,41.0,,,,,0
+DEMO0255,Individual,Demo255,Buyer,1985-12-19,M,Canada,British Columbia,Investment,5,Yes,Agency,41.0,,,,,0
+DEMO0256,Individual,Demo256,Buyer,1953-12-19,F,Germany,Bavaria,Investment,5,No,Client,73.0,1.0,456970.24,456970.24,1442.47,1
+DEMO0257,Individual,Demo257,Buyer,1957-12-19,F,UK,England,Home,4,No,Website,69.0,1.0,243978.62,243978.62,888.28,0
+DEMO0258,Individual,Demo258,Buyer,1990-12-19,M,USA,Florida,Home,5,Yes,Website,36.0,4.0,1038929.13,259732.2825,923.895,0
+DEMO0259,Individual,Demo259,Buyer,1995-12-20,M,USA,Florida,Home,3,Yes,Website,31.0,,,,,0
+DEMO0260,Individual,Demo260,Buyer,1972-12-19,F,France,Provence,Investment,5,Yes,Agency,54.0,4.0,1846856.5999999999,461714.14999999997,1325.875,1
+DEMO0261,Company,Demo261,Buyer,1997-12-19,M,USA,Florida,Home,4,No,Website,29.0,2.0,523933.7,261966.85,1013.345,0
+DEMO0262,Individual,Demo262,Buyer,1967-12-20,F,France,Provence,Investment,3,No,Agency,59.0,1.0,294184.86,294184.86,1084.57,0
+DEMO0263,Individual,Demo263,Buyer,1990-12-19,Other,Canada,Ontario,Home,3,Yes,Website,36.0,5.0,1099262.6800000002,219852.53600000002,966.158,0
+DEMO0264,Company,Demo264,Buyer,1977-12-19,F,USA,Colorado,Home,2,Yes,Agency,49.0,4.0,991603.71,247900.9275,897.1199999999999,0
+DEMO0265,Individual,Demo265,Buyer,1974-12-19,M,Canada,British Columbia,Home,5,Yes,Website,52.0,3.0,1187219.5,395739.8333333333,1295.1666666666667,1
+DEMO0266,Individual,Demo266,Buyer,1989-12-19,F,USA,Florida,Home,5,Yes,Website,37.0,2.0,508905.12,254452.56,1019.015,0
+DEMO0267,Individual,Demo267,Buyer,1974-12-19,F,USA,California,Home,4,Yes,Agency,52.0,,,,,0
+DEMO0268,Individual,Demo268,Buyer,2002-12-19,F,USA,Florida,Home,5,Yes,Agency,24.0,2.0,594808.27,297404.135,855.235,0
+DEMO0269,Individual,Demo269,Buyer,1989-12-19,M,Germany,Bavaria,Investment,2,No,Agency,37.0,1.0,144656.04,144656.04,752.5,0
+DEMO0270,Individual,Demo270,Buyer,1981-12-19,F,UK,Scotland,Home,5,Yes,Agency,45.0,1.0,165215.78,165215.78,719.72,0
+DEMO0271,Individual,Demo271,Buyer,1986-12-19,M,Germany,Berlin,Investment,5,No,Website,40.0,,,,,0
+DEMO0272,Individual,Demo272,Buyer,1987-12-20,M,UK,Scotland,Home,4,Yes,Website,39.0,1.0,286592.78,286592.78,1037.26,0
+DEMO0273,Individual,Demo273,Buyer,1994-12-19,M,USA,Nevada,Home,4,No,Website,32.0,2.0,447655.70999999996,223827.85499999998,840.4449999999999,0
+DEMO0274,Individual,Demo274,Buyer,1957-12-19,M,Germany,Bavaria,Investment,5,No,Agency,69.0,1.0,468086.51,468086.51,1124.27,1
+DEMO0275,Individual,Demo275,Buyer,1983-12-20,F,Australia,New South Wales,Investment,3,Yes,Agency,43.0,2.0,839339.62,419669.81,1170.65,1
+DEMO0276,Individual,Demo276,Buyer,1990-12-19,F,USA,Colorado,Investment,2,No,Agency,36.0,1.0,231378.9,231378.9,796.28,0
+DEMO0277,Individual,Demo277,Buyer,1999-12-20,F,USA,Nevada,Investment,4,Yes,Client,27.0,2.0,490819.18,245409.59,915.555,0
+DEMO0278,Individual,Demo278,Buyer,1966-12-19,F,Australia,Victoria,Home,4,No,Website,60.0,2.0,1032326.1699999999,516163.08499999996,1485.7649999999999,1
+DEMO0279,Individual,Demo279,Buyer,1961-12-19,F,Canada,Ontario,Investment,5,No,Website,65.0,4.0,1265889.3599999999,316472.33999999997,1080.1425,1
+DEMO0280,Individual,Demo280,Buyer,1974-12-19,F,France,Ile-de-France,Home,4,Yes,Website,52.0,2.0,639006.25,319503.125,1122.59,0
+DEMO0281,Individual,Demo281,Buyer,1989-12-19,M,Canada,British Columbia,Home,3,No,Client,37.0,,,,,0
+DEMO0282,Individual,Demo282,Buyer,1982-12-19,F,UK,Scotland,Home,3,Yes,Website,44.0,1.0,254512.93,254512.93,771.38,0
+DEMO0283,Individual,Demo283,Buyer,1997-12-19,F,USA,Colorado,Investment,3,Yes,Website,29.0,1.0,191146.76,191146.76,758.04,0
+DEMO0284,Individual,Demo284,Buyer,1994-12-19,F,USA,Colorado,Home,2,Yes,Website,32.0,4.0,740579.04,185144.76,713.835,0
+DEMO0285,Individual,Demo285,Buyer,1967-12-20,M,USA,Texas,Investment,4,Yes,Website,59.0,1.0,534039.9,534039.9,1556.14,1
+DEMO0286,Company,Demo286,Buyer,1972-12-19,F,USA,California,Home,2,No,Client,54.0,3.0,581451.1799999999,193817.05999999997,855.25,0
+DEMO0287,Individual,Demo287,Buyer,1984-12-19,Other,USA,Colorado,Home,4,No,Website,42.0,,,,,0
+DEMO0288,Individual,Demo288,Buyer,1983-12-20,F,UK,England,Investment,5,Yes,Agency,43.0,2.0,550937.4299999999,275468.71499999997,903.105,0
+DEMO0289,Individual,Demo289,Buyer,1976-12-19,M,Germany,Bavaria,Home,3,No,Client,50.0,2.0,953686.73,476843.365,1391.245,1
+DEMO0290,Individual,Demo290,Buyer,1992-12-19,M,USA,Colorado,Home,2,No,Website,34.0,2.0,491254.94999999995,245627.47499999998,830.8299999999999,0
+DEMO0291,Individual,Demo291,Buyer,1961-12-19,F,Germany,Berlin,Investment,4,No,Website,65.0,2.0,748832.7,374416.35,1262.56,1
+DEMO0292,Individual,Demo292,Buyer,1987-12-20,F,USA,Colorado,Investment,2,Yes,Website,39.0,1.0,181063.59,181063.59,631.78,0
+DEMO0293,Individual,Demo293,Buyer,1959-12-20,M,UK,England,Investment,3,No,Website,67.0,,,,,0
+DEMO0294,Individual,Demo294,Buyer,1996-12-19,M,France,Provence,Home,4,Yes,Agency,30.0,,,,,0
+DEMO0295,Individual,Demo295,Buyer,1958-12-19,F,Australia,Victoria,Home,3,No,Agency,68.0,1.0,343908.82,343908.82,1032.79,0
+DEMO0296,Individual,Demo296,Buyer,1969-12-19,M,USA,Texas,Home,4,No,Agency,57.0,,,,,0
+DEMO0297,Individual,Demo297,Buyer,1966-12-19,M,Germany,Bavaria,Investment,5,No,Website,60.0,2.0,437228.5,218614.25,749.88,0
+DEMO0298,Individual,Demo298,Buyer,1971-12-20,M,USA,Florida,Home,3,No,Website,55.0,2.0,860370.0700000001,430185.03500000003,1306.75,1
+DEMO0299,Company,Demo299,Buyer,1988-12-19,F,Canada,British Columbia,Investment,4,Yes,Agency,38.0,,,,,0
+DEMO0300,Individual,Demo300,Buyer,1992-12-19,F,Canada,Ontario,Home,2,No,Website,34.0,1.0,339161.07,339161.07,1207.84,0
+DEMO0301,Individual,Demo301,Buyer,1976-12-19,M,France,Ile-de-France,Investment,3,No,Client,50.0,,,,,0
+DEMO0302,Individual,Demo302,Buyer,1991-12-20,F,USA,Florida,Home,3,Yes,Website,35.0,1.0,238601.42,238601.42,945.82,0
+DEMO0303,Individual,Demo303,Buyer,1987-12-20,F,UK,Scotland,Investment,5,No,Website,39.0,,,,,0
+DEMO0304,Individual,Demo304,Buyer,1954-12-19,F,Australia,New South Wales,Home,4,Yes,Client,72.0,2.0,751221.12,375610.56,1024.25,1
+DEMO0305,Individual,Demo305,Buyer,1972-12-19,M,France,Ile-de-France,Investment,4,No,Website,54.0,1.0,465392.83,465392.83,1377.15,1
+DEMO0306,Individual,Demo306,Buyer,1988-12-19,F,Germany,Bavaria,Investment,5,No,Website,38.0,1.0,336802.7,336802.7,821.98,0
+DEMO0307,Individual,Demo307,Buyer,1974-12-19,F,UK,Scotland,Investment,3,Yes,Website,52.0,1.0,167879.66,167879.66,801.39,0
+DEMO0308,Individual,Demo308,Buyer,1978-12-19,M,Germany,Bavaria,Investment,3,No,Client,48.0,,,,,0
+DEMO0309,Individual,Demo309,Buyer,1979-12-20,M,USA,California,Home,4,Yes,Agency,47.0,2.0,454945.94,227472.97,845.17,0
+DEMO0310,Individual,Demo310,Buyer,1994-12-19,M,Canada,British Columbia,Home,3,Yes,Client,32.0,2.0,490681.25,245340.625,925.745,0
+DEMO0311,Individual,Demo311,Buyer,1959-12-20,F,France,Ile-de-France,Home,5,Yes,Website,67.0,1.0,190725.58,190725.58,585.0,0
+DEMO0312,Individual,Demo312,Buyer,1996-12-19,F,Australia,New South Wales,Home,2,No,Agency,30.0,4.0,632500.5,158125.125,661.4975,0
+DEMO0313,Individual,Demo313,Buyer,1987-12-20,F,USA,California,Home,5,No,Agency,39.0,1.0,210001.78,210001.78,1070.43,0
+DEMO0314,Individual,Demo314,Buyer,1987-12-20,F,USA,Nevada,Home,4,Yes,Website,39.0,1.0,176151.72,176151.72,601.31,0
+DEMO0315,Individual,Demo315,Buyer,1997-12-19,F,USA,Nevada,Home,2,No,Client,29.0,3.0,846202.28,282067.4266666667,1029.03,0
+DEMO0316,Individual,Demo316,Buyer,1978-12-19,M,USA,Nevada,Home,2,No,Website,48.0,3.0,842333.53,280777.8433333333,1045.5433333333333,0
+DEMO0317,Individual,Demo317,Buyer,1970-12-19,M,USA,Florida,Home,2,No,Agency,56.0,2.0,449731.85,224865.925,881.915,0
+DEMO0318,Individual,Demo318,Buyer,1975-12-20,F,France,Ile-de-France,Investment,2,No,Website,51.0,4.0,1403962.24,350990.56,1146.605,1
+DEMO0319,Company,Demo319,Buyer,1993-12-19,F,USA,Colorado,Home,2,No,Agency,33.0,2.0,477003.64,238501.82,974.0,0
+DEMO0320,Individual,Demo320,Buyer,1958-12-19,Other,Germany,Bavaria,Home,5,Yes,Agency,68.0,1.0,432828.16,432828.16,1512.31,1
+DEMO0321,Individual,Demo321,Buyer,1974-12-19,F,Germany,Berlin,Home,5,No,Agency,52.0,1.0,258360.51,258360.51,807.52,0
+DEMO0322,Individual,Demo322,Buyer,1987-12-20,M,Australia,Victoria,Home,3,Yes,Client,39.0,1.0,373251.35,373251.35,1056.27,0
+DEMO0323,Individual,Demo323,Buyer,1995-12-20,M,USA,Florida,Home,3,Yes,Website,31.0,,,,,0
+DEMO0324,Individual,Demo324,Buyer,1972-12-19,M,Canada,British Columbia,Investment,2,No,Agency,54.0,1.0,457235.02,457235.02,1371.92,1
+DEMO0325,Individual,Demo325,Buyer,1965-12-19,F,Australia,Victoria,Home,4,Yes,Agency,61.0,1.0,309892.04,309892.04,929.6,0
+DEMO0326,Individual,Demo326,Buyer,1976-12-19,F,France,Provence,Investment,4,No,Website,50.0,3.0,1389417.71,463139.23666666663,1241.6566666666665,1
+DEMO0327,Individual,Demo327,Buyer,1966-12-19,M,UK,Scotland,Investment,5,Yes,Website,60.0,2.0,675545.61,337772.805,1234.88,1
+DEMO0328,Individual,Demo328,Buyer,1982-12-19,F,Germany,Bavaria,Home,3,No,Website,44.0,2.0,1179378.69,589689.345,1559.33,1
+DEMO0329,Individual,Demo329,Buyer,1968-12-19,M,Australia,New South Wales,Investment,3,No,Website,58.0,,,,,0
+DEMO0330,Individual,Demo330,Buyer,1982-12-19,Other,USA,Colorado,Investment,4,No,Agency,44.0,2.0,312736.29,156368.145,622.3,0
+DEMO0331,Individual,Demo331,Buyer,1971-12-20,M,UK,Scotland,Investment,3,Yes,Website,55.0,,,,,0
+DEMO0332,Individual,Demo332,Buyer,1995-12-20,F,USA,California,Home,4,Yes,Agency,31.0,4.0,827850.1799999999,206962.54499999998,811.1675,0
+DEMO0333,Individual,Demo333,Buyer,1964-12-19,M,Australia,New South Wales,Investment,2,No,Agency,62.0,1.0,485187.35,485187.35,1175.24,1
+DEMO0334,Individual,Demo334,Buyer,1957-12-19,F,Canada,Ontario,Home,4,No,Website,69.0,3.0,859502.32,286500.7733333333,1059.28,1
+DEMO0335,Individual,Demo335,Buyer,1989-12-19,F,USA,Colorado,Home,4,Yes,Agency,37.0,2.0,404216.31000000006,202108.15500000003,790.585,0
+DEMO0336,Individual,Demo336,Buyer,1964-12-19,F,Canada,British Columbia,Investment,3,No,Website,62.0,1.0,563424.06,563424.06,1562.98,1
+DEMO0337,Individual,Demo337,Buyer,1989-12-19,F,Australia,New South Wales,Investment,3,No,Website,37.0,,,,,0
+DEMO0338,Individual,Demo338,Buyer,1966-12-19,F,Canada,Ontario,Investment,2,No,Website,60.0,2.0,828214.73,414107.365,1213.63,1
+DEMO0339,Individual,Demo339,Buyer,1996-12-19,M,Canada,British Columbia,Home,2,Yes,Agency,30.0,1.0,301325.78,301325.78,984.48,0
+DEMO0340,Individual,Demo340,Buyer,1964-12-19,M,Germany,Bavaria,Investment,5,No,Website,62.0,,,,,0
+DEMO0341,Individual,Demo341,Buyer,1974-12-19,F,USA,California,Home,2,Yes,Agency,52.0,1.0,255403.43,255403.43,925.85,0
+DEMO0342,Individual,Demo342,Buyer,1962-12-19,M,UK,Scotland,Home,5,No,Agency,64.0,,,,,0
+DEMO0343,Individual,Demo343,Buyer,1969-12-19,M,France,Ile-de-France,Home,4,Yes,Website,57.0,1.0,309071.67,309071.67,1074.12,0
+DEMO0344,Individual,Demo344,Buyer,1967-12-20,M,Canada,British Columbia,Investment,3,No,Agency,59.0,1.0,229195.14,229195.14,712.39,0
+DEMO0345,Individual,Demo345,Buyer,1985-12-19,M,UK,Scotland,Investment,3,Yes,Website,41.0,,,,,0
+DEMO0346,Individual,Demo346,Buyer,1975-12-20,F,France,Ile-de-France,Investment,2,Yes,Client,51.0,,,,,0
+DEMO0347,Individual,Demo347,Buyer,1961-12-19,M,UK,England,Investment,5,Yes,Client,65.0,2.0,654502.31,327251.155,1234.1399999999999,1
+DEMO0348,Individual,Demo348,Buyer,1987-12-20,M,USA,California,Home,3,No,Client,39.0,2.0,498594.74,249297.37,963.1400000000001,0
+DEMO0349,Individual,Demo349,Buyer,1978-12-19,M,USA,Nevada,Investment,2,Yes,Client,48.0,1.0,483758.11,483758.11,1369.46,1
+DEMO0350,Individual,Demo350,Buyer,1991-12-20,M,France,Provence,Home,5,Yes,Website,35.0,,,,,0
+DEMO0351,Individual,Demo351,Buyer,1970-12-19,F,Canada,British Columbia,Home,2,No,Client,56.0,,,,,0
+DEMO0352,Individual,Demo352,Buyer,1991-12-20,F,France,Ile-de-France,Home,3,Yes,Client,35.0,2.0,436030.29,218015.145,714.3499999999999,0
+DEMO0353,Individual,Demo353,Buyer,1983-12-20,F,Australia,New South Wales,Investment,5,No,Agency,43.0,,,,,0
+DEMO0354,Individual,Demo354,Buyer,1975-12-20,F,UK,England,Investment,3,Yes,Website,51.0,,,,,0
+DEMO0355,Individual,Demo355,Buyer,1971-12-20,M,France,Ile-de-France,Investment,3,No,Agency,55.0,,,,,0
+DEMO0356,Individual,Demo356,Buyer,1968-12-19,F,USA,California,Investment,2,No,Agency,58.0,2.0,709892.61,354946.305,1059.375,1
+DEMO0357,Individual,Demo357,Buyer,1975-12-20,M,Canada,Ontario,Investment,5,No,Website,51.0,1.0,298670.44,298670.44,1009.46,0
+DEMO0358,Individual,Demo358,Buyer,1982-12-19,M,UK,Scotland,Investment,5,No,Website,44.0,3.0,1371062.73,457020.91,1283.5833333333333,1
+DEMO0359,Individual,Demo359,Buyer,1971-12-20,M,France,Ile-de-France,Investment,5,No,Agency,55.0,1.0,282366.4,282366.4,833.41,0
+DEMO0360,Individual,Demo360,Buyer,1978-12-19,M,Germany,Bavaria,Investment,4,Yes,Website,48.0,2.0,809471.54,404735.77,1186.6399999999999,1
+DEMO0361,Individual,Demo361,Buyer,1964-12-19,F,France,Provence,Investment,4,No,Client,62.0,,,,,0
+DEMO0362,Individual,Demo362,Buyer,1988-12-19,M,USA,Colorado,Home,4,No,Agency,38.0,1.0,388038.03,388038.03,1146.74,0
+DEMO0363,Company,Demo363,Buyer,1972-12-19,M,Canada,Ontario,Home,3,No,Agency,54.0,2.0,650043.7,325021.85,1170.43,1
+DEMO0364,Individual,Demo364,Buyer,1994-12-19,F,UK,Scotland,Home,2,Yes,Website,32.0,,,,,0
+DEMO0365,Individual,Demo365,Buyer,1963-12-20,F,Canada,British Columbia,Home,3,No,Website,63.0,3.0,1208025.94,402675.3133333333,1244.0533333333333,1
+DEMO0366,Individual,Demo366,Buyer,1971-12-20,F,USA,California,Investment,2,Yes,Website,55.0,1.0,187278.21,187278.21,864.03,0
+DEMO0367,Individual,Demo367,Buyer,1973-12-19,M,France,Provence,Home,4,No,Client,53.0,1.0,461057.38,461057.38,1381.72,1
+DEMO0368,Individual,Demo368,Buyer,1960-12-19,F,USA,Texas,Investment,5,No,Agency,66.0,1.0,311289.17,311289.17,890.2,0
+DEMO0369,Individual,Demo369,Buyer,2004-12-19,M,USA,Florida,Home,5,No,Website,22.0,,,,,0
+DEMO0370,Individual,Demo370,Buyer,1959-12-20,M,Australia,New South Wales,Investment,5,No,Website,67.0,2.0,633812.24,316906.12,1019.505,1
+DEMO0371,Individual,Demo371,Buyer,1977-12-19,M,UK,Scotland,Investment,3,No,Website,49.0,3.0,1183255.06,394418.35333333333,1125.8366666666668,1
+DEMO0372,Individual,Demo372,Buyer,1991-12-20,F,Canada,British Columbia,Home,5,No,Website,35.0,1.0,190749.53,190749.53,813.1,0
+DEMO0373,Individual,Demo373,Buyer,1984-12-19,F,Germany,Bavaria,Home,3,No,Client,42.0,1.0,227853.79,227853.79,903.79,0
+DEMO0374,Individual,Demo374,Buyer,1985-12-19,M,France,Provence,Home,5,Yes,Website,41.0,3.0,578363.46,192787.81999999998,734.21,0
+DEMO0375,Individual,Demo375,Buyer,1991-12-20,M,Australia,Victoria,Home,2,Yes,Website,35.0,3.0,664238.83,221412.94333333333,900.3966666666666,0
+DEMO0376,Individual,Demo376,Buyer,1974-12-19,F,UK,England,Home,5,Yes,Client,52.0,1.0,243309.29,243309.29,814.9,0
+DEMO0377,Individual,Demo377,Buyer,1959-12-20,M,Germany,Bavaria,Investment,3,No,Agency,67.0,1.0,321095.16,321095.16,1236.94,1
+DEMO0378,Individual,Demo378,Buyer,1974-12-19,M,UK,England,Investment,2,No,Website,52.0,1.0,263623.37,263623.37,1041.28,0
+DEMO0379,Individual,Demo379,Buyer,1980-12-19,M,Germany,Bavaria,Home,2,Yes,Website,46.0,1.0,270473.05,270473.05,984.61,0
+DEMO0380,Individual,Demo380,Buyer,1987-12-20,F,USA,Nevada,Investment,5,Yes,Website,39.0,1.0,312402.03,312402.03,978.58,0
+DEMO0381,Individual,Demo381,Buyer,1967-12-20,M,UK,Scotland,Home,2,Yes,Website,59.0,1.0,537865.67,537865.67,1609.83,1
+DEMO0382,Individual,Demo382,Buyer,1964-12-19,F,USA,Colorado,Investment,5,No,Website,62.0,2.0,529910.36,264955.18,915.46,0
+DEMO0383,Individual,Demo383,Buyer,1954-12-19,M,UK,England,Investment,4,Yes,Client,72.0,,,,,0
+DEMO0384,Individual,Demo384,Buyer,1970-12-19,F,UK,Scotland,Home,4,No,Website,56.0,,,,,0
+DEMO0385,Individual,Demo385,Buyer,1967-12-20,F,USA,Nevada,Investment,2,No,Agency,59.0,3.0,532914.35,177638.11666666667,720.6166666666667,0
+DEMO0386,Individual,Demo386,Buyer,1966-12-19,F,USA,Nevada,Home,4,No,Website,60.0,3.0,1128645.9100000001,376215.3033333334,1161.2533333333333,1
+DEMO0387,Individual,Demo387,Buyer,1966-12-19,F,France,Ile-de-France,Investment,2,Yes,Agency,60.0,1.0,197335.74,197335.74,529.29,0
+DEMO0388,Individual,Demo388,Buyer,1957-12-19,M,UK,Scotland,Investment,5,No,Agency,69.0,1.0,211023.25,211023.25,779.98,0
+DEMO0389,Individual,Demo389,Buyer,1978-12-19,M,Canada,Ontario,Home,5,No,Website,48.0,1.0,212551.38,212551.38,876.97,0
+DEMO0390,Individual,Demo390,Buyer,1976-12-19,M,France,Provence,Home,5,No,Client,50.0,,,,,0
+DEMO0391,Individual,Demo391,Buyer,1978-12-19,M,Canada,British Columbia,Investment,4,Yes,Website,48.0,3.0,1328520.58,442840.19333333336,1284.39,1
+DEMO0392,Individual,Demo392,Buyer,1985-12-19,F,USA,Florida,Home,2,Yes,Client,41.0,1.0,143801.77,143801.77,752.06,0
+DEMO0393,Individual,Demo393,Buyer,1971-12-20,F,UK,Scotland,Investment,2,No,Website,55.0,,,,,0
+DEMO0394,Individual,Demo394,Buyer,1969-12-19,F,UK,England,Home,3,No,Website,57.0,1.0,222746.69,222746.69,786.23,0
+DEMO0395,Individual,Demo395,Buyer,1988-12-19,M,USA,Florida,Home,5,No,Client,38.0,1.0,275062.77,275062.77,1010.55,0
+DEMO0396,Individual,Demo396,Buyer,1970-12-19,M,Germany,Berlin,Investment,5,No,Client,56.0,1.0,379409.69,379409.69,1067.68,0
+DEMO0397,Individual,Demo397,Buyer,1972-12-19,M,USA,Florida,Home,5,No,Website,54.0,,,,,0
+DEMO0398,Individual,Demo398,Buyer,1996-12-19,M,USA,Nevada,Home,4,Yes,Agency,30.0,2.0,379528.02,189764.01,670.375,0
+DEMO0399,Individual,Demo399,Buyer,1968-12-19,F,Germany,Bavaria,Investment,5,Yes,Website,58.0,,,,,0
+DEMO0400,Individual,Demo400,Buyer,1986-12-19,M,USA,California,Home,2,No,Website,40.0,2.0,450525.42000000004,225262.71000000002,779.99,0
+DEMO0401,Individual,Demo401,Buyer,1983-12-20,M,UK,England,Home,2,Yes,Agency,43.0,2.0,296375.6,148187.8,644.365,0
+DEMO0402,Individual,Demo402,Buyer,1969-12-19,F,France,Ile-de-France,Home,4,No,Website,57.0,3.0,1003997.19,334665.73,1189.51,1
+DEMO0403,Individual,Demo403,Buyer,1968-12-19,F,Australia,Victoria,Investment,4,No,Website,58.0,3.0,1347098.48,449032.82666666666,1388.6666666666667,1
+DEMO0404,Individual,Demo404,Buyer,1994-12-19,M,Canada,British Columbia,Home,2,No,Agency,32.0,,,,,0
+DEMO0405,Individual,Demo405,Buyer,1976-12-19,F,Australia,Victoria,Investment,4,No,Website,50.0,,,,,0
+DEMO0406,Individual,Demo406,Buyer,1956-12-19,M,UK,Scotland,Home,4,No,Website,70.0,2.0,595708.3200000001,297854.16000000003,1014.94,0
+DEMO0407,Individual,Demo407,Buyer,1984-12-19,M,USA,Colorado,Home,2,No,Website,42.0,,,,,0
+DEMO0408,Individual,Demo408,Buyer,1980-12-19,Other,Germany,Berlin,Home,4,Yes,Website,46.0,2.0,497456.11,248728.055,904.065,0
+DEMO0409,Individual,Demo409,Buyer,1993-12-19,M,USA,California,Home,5,No,Website,33.0,2.0,387947.26999999996,193973.63499999998,993.1600000000001,0
+DEMO0410,Individual,Demo410,Buyer,1979-12-20,F,Australia,New South Wales,Investment,3,No,Agency,47.0,1.0,348978.69,348978.69,1219.68,0
+DEMO0411,Individual,Demo411,Buyer,1965-12-19,F,Canada,British Columbia,Investment,4,No,Website,61.0,,,,,0
+DEMO0412,Individual,Demo412,Buyer,1980-12-19,M,USA,Nevada,Investment,5,No,Client,46.0,,,,,0
+DEMO0413,Individual,Demo413,Buyer,1991-12-20,F,USA,Nevada,Home,5,No,Website,35.0,1.0,291890.4,291890.4,1022.05,0
+DEMO0414,Individual,Demo414,Buyer,1964-12-19,F,Canada,British Columbia,Home,4,Yes,Client,62.0,1.0,340663.38,340663.38,1067.17,0
+DEMO0415,Individual,Demo415,Buyer,1986-12-19,M,USA,Texas,Investment,4,Yes,Agency,40.0,1.0,281753.84,281753.84,890.3,0
+DEMO0416,Individual,Demo416,Buyer,1972-12-19,M,USA,Nevada,Home,2,Yes,Website,54.0,1.0,125852.5,125852.5,689.03,0
+DEMO0417,Individual,Demo417,Buyer,1995-12-20,F,USA,Colorado,Home,2,Yes,Website,31.0,5.0,1020079.5399999999,204015.908,753.802,0
+DEMO0418,Individual,Demo418,Buyer,1971-12-20,F,France,Provence,Investment,3,No,Agency,55.0,,,,,0
+DEMO0419,Individual,Demo419,Buyer,1974-12-19,M,Australia,New South Wales,Home,5,Yes,Website,52.0,2.0,447482.52,223741.26,803.1800000000001,0
+DEMO0420,Individual,Demo420,Buyer,1962-12-19,F,UK,England,Home,3,Yes,Agency,64.0,1.0,468432.33,468432.33,1427.35,1
+DEMO0421,Individual,Demo421,Buyer,1962-12-19,M,USA,Florida,Home,2,Yes,Website,64.0,,,,,0
+DEMO0422,Individual,Demo422,Buyer,2001-12-19,F,USA,California,Home,4,Yes,Client,25.0,3.0,754168.85,251389.61666666667,971.5033333333332,0
+DEMO0423,Individual,Demo423,Buyer,1986-12-19,F,Australia,Victoria,Home,5,Yes,Website,40.0,2.0,332607.56,166303.78,822.83,0
+DEMO0424,Individual,Demo424,Buyer,1998-12-19,F,USA,Nevada,Home,3,Yes,Agency,28.0,1.0,198665.27,198665.27,714.1,0
+DEMO0425,Individual,Demo425,Buyer,1977-12-19,F,USA,California,Home,3,No,Client,49.0,2.0,708950.97,354475.485,1052.18,0
+DEMO0426,Individual,Demo426,Buyer,1960-12-19,M,USA,Florida,Home,4,No,Website,66.0,1.0,411836.88,411836.88,1234.72,1
+DEMO0427,Individual,Demo427,Buyer,1982-12-19,M,USA,Florida,Investment,3,No,Website,44.0,1.0,273879.18,273879.18,1057.88,0
+DEMO0428,Individual,Demo428,Buyer,1954-12-19,F,Australia,New South Wales,Investment,4,No,Website,72.0,2.0,644283.36,322141.68,1026.715,1
+DEMO0429,Individual,Demo429,Buyer,1977-12-19,M,Germany,Berlin,Home,3,No,Website,49.0,2.0,375622.83999999997,187811.41999999998,821.0799999999999,0
+DEMO0430,Individual,Demo430,Buyer,1965-12-19,M,UK,Scotland,Investment,3,No,Website,61.0,4.0,1299103.5,324775.875,1174.555,1
+DEMO0431,Individual,Demo431,Buyer,1961-12-19,M,France,Ile-de-France,Investment,5,No,Agency,65.0,,,,,0
+DEMO0432,Individual,Demo432,Buyer,1990-12-19,M,USA,Florida,Investment,4,Yes,Website,36.0,,,,,0
+DEMO0433,Individual,Demo433,Buyer,1967-12-20,M,UK,England,Home,4,Yes,Agency,59.0,2.0,785803.69,392901.845,1110.5900000000001,1
+DEMO0434,Individual,Demo434,Buyer,1974-12-19,M,USA,Colorado,Home,4,No,Client,52.0,,,,,0
+DEMO0435,Individual,Demo435,Buyer,1983-12-20,M,USA,California,Home,4,Yes,Website,43.0,4.0,704390.26,176097.565,631.6675,0
+DEMO0436,Individual,Demo436,Buyer,1986-12-19,F,USA,Texas,Home,3,No,Agency,40.0,2.0,419677.52,209838.76,863.155,0
+DEMO0437,Individual,Demo437,Buyer,1985-12-19,M,UK,England,Home,3,No,Agency,41.0,,,,,0
+DEMO0438,Individual,Demo438,Buyer,1978-12-19,M,UK,Scotland,Investment,5,No,Client,48.0,,,,,0
+DEMO0439,Individual,Demo439,Buyer,1981-12-19,Other,UK,Scotland,Investment,3,No,Website,45.0,3.0,1551888.67,517296.2233333333,1487.9466666666667,1
+DEMO0440,Individual,Demo440,Buyer,1982-12-19,F,Canada,British Columbia,Investment,3,No,Agency,44.0,1.0,374009.22,374009.22,1131.34,0
+DEMO0441,Individual,Demo441,Buyer,1966-12-19,F,Canada,Ontario,Investment,3,No,Agency,60.0,2.0,618485.8,309242.9,1108.18,1
+DEMO0442,Individual,Demo442,Buyer,1980-12-19,F,USA,California,Home,3,Yes,Website,46.0,1.0,213123.3,213123.3,809.26,0
+DEMO0443,Individual,Demo443,Buyer,1966-12-19,M,USA,Florida,Investment,4,No,Website,60.0,3.0,1258955.5699999998,419651.85666666663,1264.3433333333332,1
+DEMO0444,Individual,Demo444,Buyer,1987-12-20,M,USA,Texas,Home,2,No,Website,39.0,2.0,441404.05000000005,220702.02500000002,723.02,0
+DEMO0445,Individual,Demo445,Buyer,1990-12-19,Other,USA,Colorado,Home,3,No,Website,36.0,1.0,315531.13,315531.13,1051.08,0
+DEMO0446,Individual,Demo446,Buyer,1963-12-20,M,France,Ile-de-France,Investment,4,No,Website,63.0,,,,,0
+DEMO0447,Individual,Demo447,Buyer,1969-12-19,F,Germany,Bavaria,Investment,4,Yes,Website,57.0,3.0,790776.22,263592.0733333333,870.8633333333333,0
+DEMO0448,Individual,Demo448,Buyer,1969-12-19,F,USA,Florida,Investment,4,Yes,Client,57.0,,,,,0
+DEMO0449,Individual,Demo449,Buyer,1992-12-19,M,USA,Colorado,Investment,2,Yes,Agency,34.0,4.0,962816.55,240704.1375,842.8299999999999,0
+DEMO0450,Individual,Demo450,Buyer,1981-12-19,F,USA,Nevada,Home,2,No,Website,45.0,3.0,1261294.2999999998,420431.4333333333,1310.3866666666665,1
+DEMO0451,Individual,Demo451,Buyer,1994-12-19,F,UK,England,Home,2,No,Website,32.0,3.0,723280.62,241093.54,894.34,0
+DEMO0452,Individual,Demo452,Buyer,1967-12-20,M,UK,England,Investment,3,No,Website,59.0,2.0,833142.23,416571.115,1238.565,1
+DEMO0453,Individual,Demo453,Buyer,1961-12-19,F,Australia,Victoria,Investment,2,Yes,Client,65.0,,,,,0
+DEMO0454,Individual,Demo454,Buyer,1992-12-19,M,USA,Nevada,Investment,4,Yes,Website,34.0,5.0,1023196.6,204639.32,889.9459999999999,0
+DEMO0455,Individual,Demo455,Buyer,1975-12-20,F,France,Ile-de-France,Investment,2,Yes,Agency,51.0,1.0,312462.97,312462.97,960.87,0
+DEMO0456,Individual,Demo456,Buyer,1984-12-19,M,Germany,Berlin,Home,2,No,Client,42.0,,,,,0
+DEMO0457,Individual,Demo457,Buyer,1974-12-19,M,UK,Scotland,Investment,5,No,Agency,52.0,2.0,807491.47,403745.735,1213.2350000000001,1
+DEMO0458,Individual,Demo458,Buyer,1982-12-19,F,Australia,New South Wales,Investment,3,Yes,Client,44.0,2.0,706642.0,353321.0,1158.395,1
+DEMO0459,Individual,Demo459,Buyer,1974-12-19,M,UK,Scotland,Investment,4,No,Website,52.0,3.0,1417941.76,472647.25333333336,1234.52,1
+DEMO0460,Individual,Demo460,Buyer,1953-12-19,F,Australia,Victoria,Investment,2,Yes,Agency,73.0,,,,,0
+DEMO0461,Individual,Demo461,Buyer,1991-12-20,F,France,Ile-de-France,Investment,3,No,Agency,35.0,,,,,0
+DEMO0462,Individual,Demo462,Buyer,1991-12-20,M,Australia,New South Wales,Home,3,Yes,Agency,35.0,1.0,289128.05,289128.05,1105.25,0
+DEMO0463,Individual,Demo463,Buyer,1967-12-20,M,Canada,British Columbia,Investment,5,Yes,Agency,59.0,2.0,492571.37,246285.685,1036.295,0
+DEMO0464,Individual,Demo464,Buyer,1974-12-19,F,France,Provence,Home,3,No,Agency,52.0,3.0,677629.98,225876.66,801.39,0
+DEMO0465,Individual,Demo465,Buyer,1981-12-19,F,USA,California,Investment,4,Yes,Website,45.0,2.0,843654.23,421827.115,1248.575,1
+DEMO0466,Individual,Demo466,Buyer,1972-12-19,F,France,Provence,Home,2,No,Website,54.0,,,,,0
+DEMO0467,Individual,Demo467,Buyer,1985-12-19,M,Canada,Ontario,Investment,2,No,Agency,41.0,3.0,1414664.41,471554.8033333333,1564.04,1
+DEMO0468,Individual,Demo468,Buyer,1968-12-19,M,USA,Colorado,Home,3,No,Website,58.0,1.0,258903.54,258903.54,1027.17,0
+DEMO0469,Company,Demo469,Buyer,1975-12-20,M,USA,Nevada,Home,4,No,Website,51.0,2.0,470734.02999999997,235367.01499999998,825.47,0
+DEMO0470,Individual,Demo470,Buyer,1979-12-20,M,Canada,British Columbia,Investment,4,Yes,Website,47.0,2.0,780258.13,390129.065,1131.5949999999998,1
+DEMO0471,Individual,Demo471,Buyer,1972-12-19,M,UK,England,Home,2,No,Website,54.0,3.0,741256.12,247085.37333333332,988.4499999999999,0
+DEMO0472,Individual,Demo472,Buyer,2000-12-19,M,USA,Texas,Investment,3,No,Agency,26.0,1.0,408143.91,408143.91,1276.09,0
+DEMO0473,Individual,Demo473,Buyer,1985-12-19,F,USA,California,Home,5,Yes,Agency,41.0,,,,,0
+DEMO0474,Individual,Demo474,Buyer,1994-12-19,F,USA,Colorado,Home,5,Yes,Agency,32.0,1.0,351279.16,351279.16,1205.48,0
+DEMO0475,Individual,Demo475,Buyer,1988-12-19,M,France,Ile-de-France,Home,3,Yes,Website,38.0,3.0,656646.44,218882.14666666664,745.6033333333334,0
+DEMO0476,Individual,Demo476,Buyer,1985-12-19,F,USA,Colorado,Home,5,Yes,Website,41.0,2.0,653367.95,326683.975,1000.365,0
+DEMO0477,Individual,Demo477,Buyer,1995-12-20,F,UK,England,Home,2,Yes,Website,31.0,1.0,172972.84,172972.84,821.13,0
+DEMO0478,Individual,Demo478,Buyer,1969-12-19,M,UK,Scotland,Investment,5,No,Website,57.0,2.0,627496.73,313748.365,1032.105,0
+DEMO0479,Individual,Demo479,Buyer,1973-12-19,F,UK,England,Investment,3,No,Website,53.0,1.0,329078.42,329078.42,1158.4,0
+DEMO0480,Company,Demo480,Buyer,1994-12-19,M,USA,Florida,Home,3,No,Agency,32.0,1.0,177024.04,177024.04,782.1,0
+DEMO0481,Individual,Demo481,Buyer,1988-12-19,F,USA,Texas,Home,3,Yes,Website,38.0,2.0,497376.69,248688.345,1017.575,0
+DEMO0482,Individual,Demo482,Buyer,1985-12-19,Other,USA,Texas,Home,5,Yes,Website,41.0,2.0,469598.6,234799.3,875.95,0
+DEMO0483,Individual,Demo483,Buyer,1976-12-19,M,Australia,Victoria,Home,3,No,Website,50.0,2.0,673079.53,336539.765,943.725,0
+DEMO0484,Individual,Demo484,Buyer,2002-12-19,M,Germany,Bavaria,Home,5,No,Website,24.0,2.0,468187.01,234093.505,884.21,0
+DEMO0485,Individual,Demo485,Buyer,1982-12-19,Other,Germany,Bavaria,Home,2,Yes,Website,44.0,2.0,386234.98,193117.49,680.9649999999999,0
+DEMO0486,Individual,Demo486,Buyer,1998-12-19,F,USA,California,Home,3,No,Website,28.0,,,,,0
+DEMO0487,Individual,Demo487,Buyer,1975-12-20,M,Germany,Berlin,Investment,3,No,Website,51.0,3.0,1256287.47,418762.49,1365.1133333333335,1
+DEMO0488,Individual,Demo488,Buyer,1989-12-19,F,UK,Scotland,Home,4,Yes,Website,37.0,3.0,592079.52,197359.84,831.5133333333333,0
+DEMO0489,Individual,Demo489,Buyer,1962-12-19,M,France,Provence,Investment,2,No,Agency,64.0,1.0,548136.25,548136.25,1618.51,1
+DEMO0490,Individual,Demo490,Buyer,1985-12-19,M,Germany,Berlin,Investment,4,No,Website,41.0,3.0,1301760.46,433920.1533333333,1350.3533333333332,1
+DEMO0491,Individual,Demo491,Buyer,1969-12-19,F,Canada,Ontario,Investment,2,Yes,Website,57.0,1.0,336334.82,336334.82,1142.73,0
+DEMO0492,Individual,Demo492,Buyer,1984-12-19,M,Australia,Victoria,Investment,3,No,Website,42.0,3.0,1126570.93,375523.6433333333,1089.92,1
+DEMO0493,Individual,Demo493,Buyer,1974-12-19,M,USA,Florida,Investment,4,Yes,Agency,52.0,1.0,433113.88,433113.88,1324.87,1
+DEMO0494,Individual,Demo494,Buyer,1966-12-19,F,USA,Texas,Home,4,Yes,Agency,60.0,,,,,0
+DEMO0495,Individual,Demo495,Buyer,1981-12-19,F,France,Ile-de-France,Investment,2,No,Website,45.0,,,,,0
+DEMO0496,Individual,Demo496,Buyer,1982-12-19,M,France,Provence,Home,2,No,Agency,44.0,1.0,423073.66,423073.66,1269.19,1
+DEMO0497,Individual,Demo497,Buyer,1985-12-19,M,Germany,Berlin,Home,5,Yes,Client,41.0,,,,,0
+DEMO0498,Company,Demo498,Buyer,1985-12-19,F,USA,Colorado,Home,3,Yes,Website,41.0,,,,,0
+DEMO0499,Individual,Demo499,Buyer,2001-12-19,M,USA,California,Investment,3,No,Website,25.0,,,,,0
+DEMO0500,Individual,Demo500,Buyer,1967-12-20,M,France,Provence,Investment,2,No,Website,59.0,1.0,334005.99,334005.99,1095.59,0
+DEMO0501,Individual,Demo501,Buyer,1976-12-19,F,UK,Scotland,Investment,3,No,Client,50.0,,,,,0
+DEMO0502,Individual,Demo502,Buyer,1979-12-20,F,Germany,Berlin,Investment,5,No,Website,47.0,2.0,604967.9,302483.95,1096.155,0
+DEMO0503,Individual,Demo503,Buyer,1975-12-20,F,UK,England,Home,4,No,Agency,51.0,2.0,764914.8400000001,382457.42000000004,1363.62,1
+DEMO0504,Individual,Demo504,Buyer,1989-12-19,F,USA,Colorado,Home,2,No,Client,37.0,,,,,0
+DEMO0505,Individual,Demo505,Buyer,1972-12-19,F,Australia,New South Wales,Investment,2,No,Website,54.0,1.0,406950.28,406950.28,1433.83,1
+DEMO0506,Individual,Demo506,Buyer,1973-12-19,M,UK,Scotland,Home,5,No,Client,53.0,1.0,288888.12,288888.12,931.11,0
+DEMO0507,Individual,Demo507,Buyer,1985-12-19,M,USA,California,Home,2,No,Website,41.0,,,,,0
+DEMO0508,Individual,Demo508,Buyer,1963-12-20,F,USA,Florida,Home,3,No,Website,63.0,1.0,360938.32,360938.32,1174.94,0
+DEMO0509,Individual,Demo509,Buyer,1983-12-20,Other,USA,Nevada,Home,5,No,Website,43.0,4.0,1696735.9,424183.975,1353.13,1
+DEMO0510,Individual,Demo510,Buyer,1979-12-20,M,USA,Texas,Home,3,Yes,Client,47.0,2.0,396277.52,198138.76,915.87,0
+DEMO0511,Individual,Demo511,Buyer,1987-12-20,Other,USA,Texas,Home,4,Yes,Website,39.0,1.0,188811.34,188811.34,808.6,0
+DEMO0512,Individual,Demo512,Buyer,1967-12-20,F,UK,Scotland,Home,4,Yes,Website,59.0,1.0,309615.77,309615.77,1276.02,0
+DEMO0513,Individual,Demo513,Buyer,1981-12-19,F,Germany,Bavaria,Investment,2,Yes,Agency,45.0,2.0,544172.28,272086.14,888.36,0
+DEMO0514,Individual,Demo514,Buyer,1983-12-20,F,USA,Texas,Home,2,Yes,Website,43.0,2.0,479903.85000000003,239951.92500000002,1008.3050000000001,0
+DEMO0515,Individual,Demo515,Buyer,1971-12-20,F,Germany,Bavaria,Home,3,Yes,Website,55.0,1.0,195554.65,195554.65,663.82,0
+DEMO0516,Individual,Demo516,Buyer,1983-12-20,F,France,Ile-de-France,Home,4,Yes,Website,43.0,,,,,0
+DEMO0517,Individual,Demo517,Buyer,1981-12-19,M,Germany,Bavaria,Home,3,Yes,Website,45.0,6.0,1241492.81,206915.46833333335,816.9283333333333,0
+DEMO0518,Individual,Demo518,Buyer,1986-12-19,F,USA,Texas,Investment,4,No,Client,40.0,1.0,377116.15,377116.15,1111.0,0
+DEMO0519,Individual,Demo519,Buyer,1989-12-19,F,USA,Colorado,Home,5,No,Website,37.0,1.0,183093.8,183093.8,749.3,0
+DEMO0520,Individual,Demo520,Buyer,1958-12-19,F,Germany,Bavaria,Investment,4,No,Website,68.0,,,,,0
+DEMO0521,Individual,Demo521,Buyer,1973-12-19,F,USA,Nevada,Home,3,No,Client,53.0,1.0,283011.26,283011.26,1072.29,0
+DEMO0522,Individual,Demo522,Buyer,1981-12-19,F,France,Ile-de-France,Investment,4,Yes,Agency,45.0,2.0,254030.59,127015.295,583.62,0
+DEMO0523,Individual,Demo523,Buyer,1986-12-19,F,USA,Colorado,Investment,2,Yes,Website,40.0,,,,,0
+DEMO0524,Individual,Demo524,Buyer,1981-12-19,M,France,Provence,Home,5,Yes,Agency,45.0,3.0,1331762.18,443920.7266666666,1360.8766666666668,1
+DEMO0525,Individual,Demo525,Buyer,1979-12-20,M,USA,Nevada,Home,4,Yes,Client,47.0,3.0,627990.21,209330.06999999998,878.1366666666667,0
+DEMO0526,Individual,Demo526,Buyer,1979-12-20,M,USA,California,Home,2,Yes,Website,47.0,,,,,0
+DEMO0527,Individual,Demo527,Buyer,1962-12-19,M,Germany,Bavaria,Home,5,Yes,Client,64.0,1.0,403399.7,403399.7,1349.88,1
+DEMO0528,Individual,Demo528,Buyer,1970-12-19,F,Canada,Ontario,Investment,3,No,Website,56.0,2.0,707264.51,353632.255,1055.855,1
+DEMO0529,Individual,Demo529,Buyer,1975-12-20,F,USA,Colorado,Investment,2,Yes,Website,51.0,,,,,0
+DEMO0530,Individual,Demo530,Buyer,1990-12-19,M,USA,California,Home,4,Yes,Website,36.0,,,,,0
+DEMO0531,Individual,Demo531,Buyer,1966-12-19,M,USA,California,Investment,5,Yes,Client,60.0,1.0,302067.19,302067.19,791.6,0
+DEMO0532,Individual,Demo532,Buyer,1967-12-20,F,UK,Scotland,Home,5,Yes,Agency,59.0,3.0,1000569.95,333523.31666666665,1086.68,1
+DEMO0533,Individual,Demo533,Buyer,1972-12-19,F,USA,Florida,Home,2,Yes,Agency,54.0,,,,,0
+DEMO0534,Individual,Demo534,Buyer,1971-12-20,M,UK,Scotland,Investment,3,No,Agency,55.0,,,,,0
+DEMO0535,Individual,Demo535,Buyer,1987-12-20,F,USA,California,Investment,4,Yes,Website,39.0,,,,,0
+DEMO0536,Individual,Demo536,Buyer,2000-12-19,M,Canada,Ontario,Home,3,No,Website,26.0,1.0,371376.41,371376.41,1341.01,0
+DEMO0537,Individual,Demo537,Buyer,1990-12-19,M,USA,Colorado,Investment,5,No,Website,36.0,,,,,0
+DEMO0538,Individual,Demo538,Buyer,1989-12-19,M,USA,Texas,Investment,3,Yes,Agency,37.0,3.0,589400.15,196466.71666666667,768.4866666666667,0
+DEMO0539,Individual,Demo539,Buyer,1988-12-19,F,France,Ile-de-France,Home,3,No,Website,38.0,2.0,394536.48,197268.24,852.315,0
+DEMO0540,Individual,Demo540,Buyer,1970-12-19,F,Canada,Ontario,Investment,5,No,Agency,56.0,3.0,1229281.8,409760.60000000003,1344.33,1
+DEMO0541,Individual,Demo541,Buyer,1950-12-19,F,USA,Nevada,Investment,4,Yes,Agency,76.0,1.0,316363.2,316363.2,1128.91,0
+DEMO0542,Individual,Demo542,Buyer,1967-12-20,M,Australia,Victoria,Investment,4,No,Website,59.0,1.0,486519.32,486519.32,1341.98,1
+DEMO0543,Individual,Demo543,Buyer,1974-12-19,F,Germany,Berlin,Home,3,No,Website,52.0,,,,,0
+DEMO0544,Individual,Demo544,Buyer,1964-12-19,F,Germany,Bavaria,Investment,3,No,Website,62.0,3.0,1115959.25,371986.4166666667,1325.7466666666667,1
+DEMO0545,Individual,Demo545,Buyer,1995-12-20,M,USA,Florida,Home,2,Yes,Agency,31.0,,,,,0
+DEMO0546,Individual,Demo546,Buyer,2002-12-19,F,USA,California,Investment,3,No,Website,24.0,1.0,263385.17,263385.17,963.91,0
+DEMO0547,Individual,Demo547,Buyer,1996-12-19,F,USA,Texas,Home,3,Yes,Website,30.0,3.0,579667.5,193222.5,785.5,0
+DEMO0548,Individual,Demo548,Buyer,2001-12-19,F,France,Ile-de-France,Home,4,Yes,Website,25.0,,,,,0
+DEMO0549,Individual,Demo549,Buyer,1980-12-19,F,Germany,Bavaria,Investment,2,Yes,Agency,46.0,,,,,0
+DEMO0550,Individual,Demo550,Buyer,1990-12-19,M,UK,Scotland,Home,4,Yes,Website,36.0,3.0,650643.8099999999,216881.27,821.3333333333334,0
+DEMO0551,Individual,Demo551,Buyer,1968-12-19,M,UK,Scotland,Investment,4,No,Client,58.0,3.0,1199834.47,399944.8233333333,1196.5033333333333,1
+DEMO0552,Individual,Demo552,Buyer,1970-12-19,F,UK,England,Home,4,Yes,Website,56.0,3.0,563340.06,187780.02000000002,759.1,0
+DEMO0553,Individual,Demo553,Buyer,1985-12-19,F,France,Ile-de-France,Home,2,Yes,Client,41.0,1.0,266056.55,266056.55,1132.7,0
+DEMO0554,Individual,Demo554,Buyer,1968-12-19,Other,France,Ile-de-France,Home,3,No,Website,58.0,1.0,317208.61,317208.61,982.4,0
+DEMO0555,Individual,Demo555,Buyer,1975-12-20,F,Germany,Berlin,Home,2,Yes,Agency,51.0,3.0,700148.43,233382.81000000003,846.2233333333334,0
+DEMO0556,Individual,Demo556,Buyer,1986-12-19,F,USA,California,Home,4,Yes,Website,40.0,5.0,1151714.28,230342.856,945.4860000000001,0
+DEMO0557,Individual,Demo557,Buyer,1990-12-19,M,USA,Texas,Home,5,Yes,Website,36.0,2.0,379942.16000000003,189971.08000000002,855.845,0
+DEMO0558,Individual,Demo558,Buyer,1975-12-20,F,UK,England,Investment,3,Yes,Website,51.0,,,,,0
+DEMO0559,Individual,Demo559,Buyer,1981-12-19,F,Germany,Berlin,Investment,2,Yes,Agency,45.0,2.0,807685.32,403842.66,1210.3400000000001,1
+DEMO0560,Individual,Demo560,Buyer,1978-12-19,F,UK,Scotland,Investment,5,No,Client,48.0,,,,,0
+DEMO0561,Individual,Demo561,Buyer,1987-12-20,F,UK,England,Investment,4,No,Website,39.0,,,,,0
+DEMO0562,Individual,Demo562,Buyer,2001-12-19,M,UK,Scotland,Home,5,Yes,Website,25.0,1.0,256096.15,256096.15,945.04,0
+DEMO0563,Individual,Demo563,Buyer,1970-12-19,M,Germany,Berlin,Home,5,No,Website,56.0,2.0,573512.14,286756.07,1122.6100000000001,0
+DEMO0564,Individual,Demo564,Buyer,1977-12-19,F,Canada,British Columbia,Investment,4,No,Website,49.0,1.0,540480.18,540480.18,1597.72,1
+DEMO0565,Individual,Demo565,Buyer,1983-12-20,F,USA,Nevada,Investment,5,Yes,Client,43.0,1.0,524627.8,524627.8,1412.29,1
+DEMO0566,Individual,Demo566,Buyer,1979-12-20,M,Canada,British Columbia,Home,2,No,Website,47.0,2.0,730930.74,365465.37,1179.02,1
+DEMO0567,Individual,Demo567,Buyer,1985-12-19,F,Australia,New South Wales,Investment,3,No,Agency,41.0,,,,,0
+DEMO0568,Individual,Demo568,Buyer,1981-12-19,M,USA,Colorado,Home,3,Yes,Website,45.0,1.0,210277.41,210277.41,765.6,0
+DEMO0569,Individual,Demo569,Buyer,1999-12-20,M,USA,Colorado,Home,5,Yes,Website,27.0,2.0,392230.56,196115.28,749.3399999999999,0
+DEMO0570,Individual,Demo570,Buyer,1985-12-19,F,Germany,Bavaria,Investment,2,No,Website,41.0,2.0,1020899.87,510449.935,1559.115,1
+DEMO0571,Individual,Demo571,Buyer,1988-12-19,F,USA,Texas,Home,2,Yes,Website,38.0,1.0,227634.84,227634.84,957.45,0
+DEMO0572,Individual,Demo572,Buyer,1973-12-19,M,Germany,Bavaria,Home,3,No,Agency,53.0,3.0,1164902.73,388300.91,1294.3933333333334,1
+DEMO0573,Individual,Demo573,Buyer,1979-12-20,F,Germany,Berlin,Investment,2,No,Agency,47.0,2.0,829948.27,414974.135,1239.705,1
+DEMO0574,Individual,Demo574,Buyer,1966-12-19,F,Canada,British Columbia,Home,3,No,Website,60.0,,,,,0
+DEMO0575,Company,Demo575,Buyer,1973-12-19,M,Australia,New South Wales,Investment,3,No,Website,53.0,,,,,0
+DEMO0576,Individual,Demo576,Buyer,1969-12-19,M,UK,England,Investment,3,Yes,Website,57.0,3.0,1414975.3,471658.43333333335,1316.5233333333333,1
+DEMO0577,Individual,Demo577,Buyer,1957-12-19,F,USA,Florida,Home,4,Yes,Agency,69.0,1.0,381831.66,381831.66,1125.07,0
+DEMO0578,Individual,Demo578,Buyer,1976-12-19,F,Australia,New South Wales,Investment,3,No,Website,50.0,3.0,1014588.95,338196.31666666665,1040.6833333333334,1
+DEMO0579,Individual,Demo579,Buyer,1971-12-20,M,Canada,Ontario,Home,3,No,Agency,55.0,,,,,0
+DEMO0580,Individual,Demo580,Buyer,1984-12-19,M,USA,Florida,Home,2,Yes,Agency,42.0,1.0,220659.39,220659.39,952.41,0
+DEMO0581,Individual,Demo581,Buyer,1980-12-19,M,France,Provence,Investment,4,Yes,Website,46.0,,,,,0
+DEMO0582,Individual,Demo582,Buyer,1979-12-20,M,France,Provence,Investment,3,No,Client,47.0,1.0,251326.02,251326.02,791.85,0
+DEMO0583,Individual,Demo583,Buyer,1974-12-19,M,France,Provence,Home,5,No,Website,52.0,2.0,497726.30000000005,248863.15000000002,1053.9850000000001,0
+DEMO0584,Individual,Demo584,Buyer,1994-12-19,F,Canada,British Columbia,Investment,5,Yes,Agency,32.0,1.0,198860.72,198860.72,909.79,0
+DEMO0585,Individual,Demo585,Buyer,1981-12-19,M,Canada,British Columbia,Home,3,No,Agency,45.0,1.0,306140.58,306140.58,981.0,0
+DEMO0586,Individual,Demo586,Buyer,1954-12-19,M,Canada,Ontario,Investment,5,Yes,Agency,72.0,1.0,348326.69,348326.69,1158.49,1
+DEMO0587,Individual,Demo587,Buyer,1989-12-19,F,USA,California,Investment,2,Yes,Website,37.0,2.0,357564.34,178782.17,654.64,0
+DEMO0588,Individual,Demo588,Buyer,1988-12-19,M,USA,Colorado,Home,3,Yes,Website,38.0,1.0,157863.02,157863.02,672.54,0
+DEMO0589,Individual,Demo589,Buyer,1988-12-19,F,USA,Florida,Investment,2,Yes,Agency,38.0,,,,,0
+DEMO0590,Individual,Demo590,Buyer,2003-12-20,F,France,Provence,Home,3,No,Website,23.0,1.0,157065.49,157065.49,778.89,0
+DEMO0591,Individual,Demo591,Buyer,1970-12-19,F,France,Ile-de-France,Investment,5,No,Client,56.0,2.0,479675.18,239837.59,886.75,0
+DEMO0592,Individual,Demo592,Buyer,1980-12-19,F,UK,Scotland,Home,3,No,Client,46.0,1.0,240858.93,240858.93,1230.08,0
+DEMO0593,Individual,Demo593,Buyer,1985-12-19,F,Canada,British Columbia,Investment,4,No,Website,41.0,4.0,990603.56,247650.89,956.1775,0
+DEMO0594,Individual,Demo594,Buyer,1983-12-20,M,France,Ile-de-France,Home,4,No,Website,43.0,,,,,0
+DEMO0595,Individual,Demo595,Buyer,1979-12-20,M,Germany,Bavaria,Home,5,No,Agency,47.0,3.0,624716.23,208238.74333333332,925.6466666666666,0
+DEMO0596,Individual,Demo596,Buyer,1976-12-19,M,Canada,Ontario,Home,3,No,Agency,50.0,,,,,0
+DEMO0597,Individual,Demo597,Buyer,1972-12-19,M,USA,Texas,Home,2,Yes,Agency,54.0,2.0,978272.98,489136.49,1304.8,1
+DEMO0598,Individual,Demo598,Buyer,1995-12-20,F,UK,Scotland,Investment,5,No,Agency,31.0,,,,,0
+DEMO0599,Individual,Demo599,Buyer,1980-12-19,M,USA,Florida,Home,5,Yes,Website,46.0,3.0,971242.95,323747.64999999997,1113.79,1
+DEMO0600,Individual,Demo600,Buyer,1965-12-19,F,USA,Nevada,Investment,2,No,Agency,61.0,,,,,0
